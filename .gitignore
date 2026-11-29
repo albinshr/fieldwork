@@ -1,0 +1,5 @@
+# Personal progress/recovery downloads must stay private.
+fieldwork-sde-progress*.json
+fieldwork-rejected-storage*.txt
+.DS_Store
+Thumbs.db

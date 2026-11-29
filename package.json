@@ -1,0 +1,13 @@
+{
+  "name": "fieldwork-ai-learning-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone offline-first AI learning and progress lab for experienced software engineers",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node tests/browser.mjs"
+  }
+}
