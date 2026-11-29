@@ -1,18 +1,18 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Fieldwork — Python & AI practice</title>
 <style>
-:root{--paper:#f7f9fc;--white:#fff;--ink:#162c42;--body:#334f65;--muted:#536b80;--line:#cbd7e2;--blue:#214fbc;--pale:#eaf0fc;--green:#116855}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--body);font:16px/1.65 'Trebuchet MS',Verdana,sans-serif}a{color:var(--blue)}button,input,textarea,select{font:inherit}button,a,input,textarea,select,summary{outline-offset:4px}:focus-visible{outline:3px solid var(--blue)}button,.button{cursor:pointer;border:1px solid var(--line);background:white;color:var(--ink);border-radius:6px;padding:8px 13px;text-decoration:none}button:hover,.button:hover{background:var(--pale)}button.primary{background:var(--blue);color:white;border-color:var(--blue)}button:disabled{opacity:.5;cursor:default}h1,h2,h3,h4{color:var(--ink);line-height:1.25}h1{font-size:clamp(32px,4vw,46px);letter-spacing:-1.2px;margin:10px 0 16px}h2{font-size:30px;letter-spacing:-.5px;margin:0 0 16px}h3{font-size:21px;margin:0 0 12px}h4{font-size:17px;margin:0 0 8px}p{max-width:72ch;margin:0 0 16px}small,.small{font-size:14px;color:var(--muted)}header{background:white;border-bottom:1px solid var(--line);padding:16px max(24px,4vw);display:flex;gap:20px;align-items:center;justify-content:space-between}.brand{font-size:24px;font-weight:bold;color:var(--ink);letter-spacing:-.7px}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.actions button,.actions a{font-size:14px}.wrap{max-width:1370px;margin:auto;padding:32px 4% 60px}.intro{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:45px;align-items:center;margin-bottom:24px}.intro p{margin-bottom:10px}.pace{border-left:3px solid var(--blue);padding:4px 0 4px 20px}.pace strong{font-size:23px;color:var(--ink)}progress{display:block;width:100%;height:10px;accent-color:var(--blue);margin:12px 0}.storage{font-size:14px;border-radius:6px;background:var(--pale);padding:10px 14px;margin-bottom:28px}.storage.warning{background:#fff0d1;color:#62430c}.layout{display:grid;grid-template-columns:242px minmax(0,1fr);gap:35px}.route{position:sticky;top:18px;max-height:85vh;overflow:auto}.route h2{font-size:18px;margin-bottom:8px}.daylink{display:block;text-align:left;width:100%;font-size:14px;border:0;background:none;border-radius:5px;line-height:1.45;margin:3px 0;padding:10px}.daylink small{display:block;font-size:12px}.daylink[aria-current="step"]{background:var(--pale);color:var(--blue);font-weight:bold}.daylink.done:before{content:'✓ ';color:var(--green)}.mobile-route{display:none}.lesson{min-width:0}.lesson-head{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}.meta{font-size:14px;color:var(--muted);margin-bottom:8px}.lesson-head h2{margin-bottom:12px}.next-action{padding:14px 18px;border-left:3px solid var(--blue);background:var(--pale);color:var(--ink);margin:16px 0 0}.block{background:white;border:1px solid var(--line);border-radius:9px;padding:27px;margin:0 0 22px}.section-copy{white-space:pre-line}.worked{background:#edf3fa;padding:22px;border-radius:7px;margin:22px 0}pre{background:#162c42;color:#edf4ff;overflow:auto;padding:20px;border-radius:7px;font:14px/1.7 Menlo,Consolas,monospace;tab-size:4;max-width:100%}code{font-family:Menlo,Consolas,monospace}p code,li code{font-size:.9em;background:var(--pale);padding:1px 4px}.table-scroll{max-width:100%;overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;margin:12px 0}th,td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}th{color:var(--ink);background:#e6eef9}td{font-family:Menlo,Consolas,monospace;font-size:13px}.trace-caption{font-size:14px;color:var(--muted)}details{margin-top:12px}summary{color:var(--blue);cursor:pointer}details p{margin-top:10px;white-space:pre-line}.practice-item,.question{border-top:1px solid var(--line);padding-top:22px;margin-top:22px}.practice-item label,.complete{display:flex;gap:12px;align-items:start;color:var(--ink)}input[type=checkbox]{width:20px;height:20px;accent-color:var(--blue);flex-shrink:0;margin:4px 0}.question>label,.field label{display:block;color:var(--ink);margin:0 0 8px;font-weight:bold}.question .level{color:var(--blue);font-size:14px;margin-bottom:5px}textarea{width:100%;min-height:100px;resize:vertical;line-height:1.6;padding:11px;border:1px solid #9aafc5;border-radius:5px;color:var(--ink);background:white}input[type=date],input[type=number],select{max-width:100%;padding:8px;border:1px solid #9aafc5;border-radius:5px;color:var(--ink);background:white}.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{margin-bottom:18px}.field textarea{min-height:85px}.checkin{border-top:4px solid var(--green)}#share-prompt{min-height:265px;background:#f3f6fb;font-size:14px}.bottom-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:24px}.skip{position:absolute;left:12px;top:-100px;background:white;padding:10px}.skip:focus{top:5px;z-index:2}footer{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:22px;margin-top:35px}dialog{max-width:540px;width:calc(100% - 32px);border:1px solid var(--line);border-radius:9px;padding:25px;color:var(--body)}dialog::backdrop{background:#162c4266}#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:10px 20px;border-radius:6px;max-width:90%;z-index:3}[hidden]{display:none!important}@media(max-width:850px){.layout{grid-template-columns:205px minmax(0,1fr);gap:22px}.intro{grid-template-columns:1fr 235px;gap:25px}.block{padding:22px}}@media(max-width:650px){header{padding:14px 18px;align-items:start}.actions{justify-content:end;max-width:235px}.actions button,.actions a{font-size:12px;padding:7px 8px}.wrap{padding:24px 18px 40px}.intro{display:block}.pace{margin-top:22px}.layout{display:block}.route{display:none}.mobile-route{display:block;margin-bottom:25px}.mobile-route label{display:block;margin-bottom:6px}.mobile-route select{width:100%}h1{font-size:35px}h2{font-size:27px}.block{padding:21px 17px}.fields{grid-template-columns:1fr;gap:0}pre{padding:14px;font-size:12px}.worked{padding:15px}th,td{padding:8px}.bottom-nav{flex-wrap:wrap}}@media print{header,.route,.mobile-route,.bottom-nav,.actions{display:none}.layout,.intro{display:block}.block{break-inside:avoid}.wrap{padding:0}}
+:root{--paper:#fff;--ink:#162c42;--body:#334f65;--muted:#536b80;--line:#d7e0e9;--blue:#214fbc;--pale:#f1f5fc;--green:#116855}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--body);font:16px/1.65 'Trebuchet MS',Verdana,sans-serif}a{color:var(--blue)}button,input,textarea,select{font:inherit}button,a,input,textarea,select,summary{outline-offset:4px}:focus-visible{outline:3px solid var(--blue)}button,.button{cursor:pointer;border:1px solid var(--line);background:white;color:var(--ink);border-radius:5px;padding:8px 13px;text-decoration:none;display:inline-block}button:hover,.button:hover{background:var(--pale)}button.primary,.button.primary{background:var(--blue);color:white;border-color:var(--blue)}button:disabled{opacity:.5;cursor:default}h1,h2,h3,h4{color:var(--ink);line-height:1.3}h1{font-size:clamp(28px,4vw,38px);letter-spacing:-.8px;margin:8px 0 14px}h2{font-size:23px;letter-spacing:-.3px;margin:0 0 20px}h3{font-size:19px;margin:0 0 12px}h4{font-size:16px;margin:18px 0 8px}p{max-width:72ch;margin:0 0 16px}small,.small{font-size:14px;color:var(--muted)}header{max-width:860px;margin:auto;padding:18px 30px;display:flex;gap:20px;align-items:center;justify-content:space-between}.brand{font-size:22px;font-weight:bold;color:var(--ink);letter-spacing:-.5px}.tools{position:relative;font-size:14px}.tools>summary{color:var(--muted)}.tools-list{position:absolute;right:0;top:32px;width:205px;background:white;border:1px solid var(--line);border-radius:7px;padding:10px;z-index:4;box-shadow:0 8px 25px #162c4214}.tools-list>*{display:block;width:100%;margin:4px 0;text-align:left;font-size:14px}.wrap{max-width:860px;margin:auto;padding:0 30px 50px}.day-picker{display:flex;align-items:end;gap:15px;justify-content:space-between;padding:6px 0 14px;border-bottom:1px solid var(--line)}.day-picker label{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}.day-picker select{max-width:100%;width:420px;padding:9px 30px 9px 10px;border:1px solid var(--line);border-radius:5px;color:var(--ink);background:white}.picker-main{min-width:0}.progress-note{text-align:right;font-size:13px;color:var(--muted);flex-shrink:0}.progress-note span{display:block}.progress-note button{font-size:13px;padding:4px 0;border:0;background:none;color:var(--blue)}progress{display:block;width:110px;height:4px;accent-color:var(--blue);margin:0 0 6px auto}.storage{font-size:13px;color:var(--muted);margin:7px 0 18px}.storage.warning{background:#fff0d1;color:#62430c;padding:12px;border-radius:5px}.lesson-head{margin-bottom:20px}.meta{font-size:14px;color:var(--muted)}.outcome{font-size:18px;line-height:1.55;color:var(--ink)}.step{padding:28px 0;border-top:1px solid var(--line)}.step h2 span{color:var(--blue);margin-right:10px;font-weight:normal}.learn-copy p{max-width:67ch}.code-head{display:flex;gap:15px;align-items:center;justify-content:space-between;margin-top:20px}.code-head h3{margin:0;font-size:16px}.copy-code{font-size:13px;padding:4px 9px}pre{background:#f3f6fa;border:1px solid #e1e8ef;color:var(--ink);overflow:auto;padding:17px;border-radius:5px;font:14px/1.7 Menlo,Consolas,monospace;tab-size:4;max-width:100%;margin:10px 0 18px}code{font-family:Menlo,Consolas,monospace}details{margin:16px 0}summary{color:var(--blue);cursor:pointer}details>p:first-of-type{margin-top:12px}.section-copy{white-space:pre-line}.worked{background:var(--pale);padding:18px;border-radius:5px;margin:18px 0}.table-scroll{max-width:100%;overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;margin:10px 0}th,td{border-bottom:1px solid var(--line);padding:9px;vertical-align:top}th{color:var(--ink)}td{font-family:Menlo,Consolas,monospace;font-size:13px}.trace-caption{font-size:14px;color:var(--muted)}.practice-steps{padding-left:23px;margin:0 0 22px}.practice-steps li{padding:0 0 10px 3px;max-width:70ch}.example{border-left:3px solid var(--line);padding-left:17px;margin:18px 0}.example p{font-size:14px;color:var(--muted)}.practice-link{padding:15px 0}.practice-link p{font-size:14px;margin:10px 0 0}.practice-link .button{font-size:15px}.question{border-top:1px solid var(--line);padding-top:18px;margin-top:18px}.question>label,.field label{display:block;color:var(--ink);margin:0 0 8px;font-weight:bold}.question .level{color:var(--blue);font-size:14px;margin-bottom:5px}.question details p,.practice-hint p{white-space:pre-line}textarea{width:100%;min-height:100px;resize:vertical;line-height:1.6;padding:11px;border:1px solid #9aafc5;border-radius:5px;color:var(--ink);background:white}input[type=date],input[type=number]{max-width:100%;padding:8px;border:1px solid #9aafc5;border-radius:5px;color:var(--ink);background:white}.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{margin-bottom:18px}.field textarea{min-height:85px}.task,.complete{display:flex;gap:12px;align-items:start;color:var(--ink);margin:16px 0}input[type=checkbox]{width:20px;height:20px;accent-color:var(--blue);flex-shrink:0;margin:4px 0}.gate-list{padding-left:22px}.checkin{padding-top:8px}#share-prompt{min-height:260px;background:#f3f6fa;font-size:14px}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.bottom-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:28px}.skip{position:absolute;left:12px;top:-100px;background:white;padding:10px}.skip:focus{top:5px;z-index:5}footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:20px;margin-top:32px}dialog{max-width:540px;width:calc(100% - 32px);border:1px solid var(--line);border-radius:8px;padding:25px;color:var(--body)}dialog::backdrop{background:#162c4266}#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:10px 20px;border-radius:6px;max-width:90%;z-index:6}[hidden]{display:none!important}@media(max-width:600px){header{padding:14px 20px}.wrap{padding:0 20px 35px}.day-picker{display:block;padding-top:3px}.progress-note{display:flex;align-items:center;gap:10px;max-width:none!important;margin-top:10px;text-align:left}.progress-note span{display:inline}.progress-note button{margin-left:auto;white-space:nowrap}.progress-note progress{margin:0;width:55px}.storage{font-size:12px}.day-picker select{width:100%;font-size:14px}.progress-note{padding-top:0;max-width:105px;font-size:12px}.progress-note button{font-size:12px}progress{width:90px}.storage{margin-bottom:15px}h1{font-size:29px}.step{padding:22px 0}.outcome{font-size:17px}.fields{grid-template-columns:1fr;gap:0}pre{font-size:12px;padding:13px}.worked{padding:12px;margin-left:0;margin-right:0}th,td{padding:7px}.actions button{font-size:14px}.tools-list{top:30px}.example{padding-left:12px}}@media print{header,.day-picker,.bottom-nav,.copy-code,.actions{display:none}.wrap{padding:0}.step{break-inside:avoid}}
 </style></head><body>
-<a class="skip" href="#lesson-title">Skip to lesson</a><header><div class="brand">Fieldwork</div><nav class="actions" aria-label="Tools"><a class="button" href="ai-lab.html">AI project lab</a><button id="backup">Back up JSON</button><button id="import">Restore</button><button id="download">Download app</button></nav></header>
-<div class="wrap"><section class="intro"><div><h1>Turn understanding into working code.</h1><p>Python interview practice and an ML/AI refresh for a software engineer. Read a short explanation, trace an example, then implement it yourself.</p><p class="small">A learning route through Python implementation, ML essentials, and AI software design. Practice is preparation, not a certificate.</p></div><aside class="pace"><strong>One learning block at a time</strong><p class="small">Start with a one-hour block. Split it when needed, use optional practice for repair, and revisit earlier problems before adding new ones.</p><progress id="progress" value="0" max="1" aria-label="Completed learning days"></progress><span id="progress-count" class="small"></span><br><button id="resume">Continue next core day</button></aside></section>
+<a class="skip" href="#lesson-title">Skip to lesson</a><header><div class="brand">Fieldwork</div><details class="tools"><summary>Tools & backup</summary><nav class="tools-list" aria-label="Tools"><button id="backup">Back up JSON</button><button id="import">Restore JSON</button><button id="download">Download app</button><a class="button" href="ai-lab.html">Original AI project lab</a></nav></details></header>
+<div class="wrap"><nav class="day-picker" aria-label="Choose a learning day"><div class="picker-main"><label for="day-select">Your learning day</label><select id="day-select"></select></div><div class="progress-note"><progress id="progress" value="0" max="1" aria-label="Completed learning days"></progress><span id="progress-count"></span><button id="resume">Next unfinished day</button></div></nav>
 <div class="storage" id="storage-status" role="status"><span id="storage-message"></span><button id="recover" hidden>Download protected data</button></div>
-<div class="layout"><aside class="route"><h2>Your learning days</h2><p class="small">Follow in order. Move a day if work runs long; don’t rush the implementation.</p><nav id="day-nav" aria-label="Learning days"></nav></aside><main class="lesson" id="lesson"><div class="mobile-route"><label for="day-select">Choose a learning day</label><select id="day-select"></select></div><div id="lesson-content"></div></main></div>
-<footer><p><strong>Local practice, simple check-ins.</strong> Checkboxes, answers, and drafts stay in this browser, not on GitHub. Clearing browser data can erase them. Back up JSON regularly. No login, backend, analytics, AI grading, or Python execution. Run code in your own editor.</p><p>At the end of a day, copy the check-in prompt into Lor. Only after you share it can the agent update the <a href="https://github.com/albinshr/fieldwork/blob/main/learning-log.md" target="_blank" rel="noopener noreferrer">public learning log</a>. This website cannot push changes or automatically sync. Never include credentials, employer-confidential code, customer data, or private interview material.</p><details><summary>Earlier AI curriculum and offline use</summary><p>The original 21-session <a href="ai-lab.html">AI project lab</a> is unchanged, with its existing browser progress and JSON backups. This daily route uses a separate progress namespace. Backups from one track should be restored in that track.</p><p>Download app saves this daily curriculum as a standalone HTML file with no personal progress. Restore your JSON backup separately. The downloaded file works offline; resource and archive links need the hosted site/internet. File and website progress are separate. Learning checkboxes and self-checks are self-reported, not graded.</p></details></footer></div>
+<main class="lesson" id="lesson"><div id="lesson-content"></div></main>
+<footer><p>Notes and progress stay in this browser. <strong>No automatic GitHub sync.</strong> Back up JSON before clearing browser data.</p><details><summary>Privacy, external practice & offline use</summary><p>This static page does not run Python or grade answers. Open a linked exercise to practice elsewhere, or use your own editor. External sites need internet and may require an account. Their completion is not imported here; mark progress yourself. This page does not send your notes or code to those sites.</p><p>Only paste public-safe code into external tools. Never share credentials, confidential code, customer data, or private interview material. Checkboxes record your own assessment, not certification.</p><p>Download app saves the lessons without personal progress. Back up JSON separately. Offline lessons work, but external practice links need internet. File and website progress are separate. The original <a href="ai-lab.html">AI project lab</a> retains its own progress and backups.</p><p>To publish a learning report, paste the end-of-day prompt in Lor. The agent can then review your report and update the <a href="https://github.com/albinshr/fieldwork/blob/main/learning-log.md" target="_blank" rel="noopener noreferrer">public learning log</a>. This website cannot push changes.</p></details></footer></div>
 <input type="file" id="import-file" accept="application/json,.json" hidden><dialog id="restore-dialog" aria-labelledby="restore-title"><h2 id="restore-title">Replace daily-route progress?</h2><p id="restore-summary"></p><p>This replaces this route’s local answers and drafts. Back up first. The original AI project lab is not changed.</p><div class="actions"><button id="cancel-restore">Cancel</button><button id="confirm-restore" class="primary">Replace progress</button></div></dialog><div id="toast" role="status" hidden></div>
 <script id="curriculum" type="application/json">[
  {
   "id": "day-01",
-  "title": "Turn an idea into executable Python",
+  "title": "Count events in Python",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "python",
@@ -68,12 +68,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Turn an idea into executable Python trace, what do the state columns represent?",
+    "prompt": "In today's Count events in Python trace, what do the state columns represent?",
     "check": "Track user, before, after. The last shown state is ['a', \"{'a':1,'b':1}\", \"{'a':2,'b':1}\"]. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Turn an idea into executable Python to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Count events in Python to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Write the function contract, one ordinary example, one edge case, then a correct simple approach before optimizing."
    },
    {
@@ -108,11 +108,34 @@
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
   },
-  "solution": "def frequent_users(events, k):\n    if k <= 0:\n        raise ValueError(\"k must be positive\")\n    counts = {}\n    for user, timestamp in events:\n        counts[user] = counts.get(user, 0) + 1\n    return sorted(user for user, count in counts.items() if count >= k)\n\nassert frequent_users([], 1) == []\nassert frequent_users([('b', 1), ('a', 2), ('b', 3)], 2) == ['b']\nassert frequent_users([('b', 1), ('a', 2)], 1) == ['a', 'b']\n"
+  "solution": "def frequent_users(events, k):\n    if k <= 0:\n        raise ValueError(\"k must be positive\")\n    counts = {}\n    for user, timestamp in events:\n        counts[user] = counts.get(user, 0) + 1\n    return sorted(user for user, count in counts.items() if count >= k)\n\nassert frequent_users([], 1) == []\nassert frequent_users([('b', 1), ('a', 2), ('b', 3)], 2) == ['b']\nassert frequent_users([('b', 1), ('a', 2)], 1) == ['a', 'b']\n",
+  "guide": {
+   "outcome": "Count events per user and return the users who meet a cutoff.",
+   "steps": [
+    "Write the frequent_users contract: count every event, return sorted IDs, and reject k <= 0.",
+    "Fill in the counting loop, then select IDs whose counts are at least k.",
+    "Run empty, repeated-user, k=1, and invalid-k tests; record any help used."
+   ],
+   "example": {
+    "input": "frequent_users([('b', 1), ('a', 2), ('b', 3)], 2)",
+    "output": "['b']",
+    "note": "Timestamps do not change the count; this is a minimum event count, not a top-k ranking."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+    "label": "LeetCode: Top K Frequent Elements",
+    "note": "Related exercise, not the on-page function. Read its frequency-counting task; list how “k most frequent” differs from a minimum-count cutoff before attempting it."
+   },
+   "learn": [
+    "A dictionary stores a value under a key. Use the user ID as the key and the event count as the value.",
+    "For each event, read the old count, add one, and store the new count. After counting, return IDs that meet the cutoff."
+   ],
+   "check": "Keep your code and tests. Note any help you used and anything still unclear."
+  }
  },
  {
   "id": "day-02",
-  "title": "Hash maps and honest ML baselines",
+  "title": "Find a pair with a dictionary",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "python_ml",
@@ -169,7 +192,7 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Hash maps and honest ML baselines trace, what do the state columns represent?",
+    "prompt": "In today's Find a pair with a dictionary trace, what do the state columns represent?",
     "check": "Track i, value, complement, previous map, decision. The last shown state is [1, 7, 2, '{2:0}', 'return(0,1)']. Explain units and assumptions, not only names."
    },
    {
@@ -199,7 +222,7 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day01 (Turn an idea into executable Python); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day01 (Count events in Python); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "lookup_trace",
@@ -211,11 +234,34 @@
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
   },
-  "solution": "def two_sum(nums, target):\n    seen = {}  # value -> index among previously visited elements\n    for i, value in enumerate(nums):\n        complement = target - value\n        if complement in seen:\n            return (seen[complement], i)\n        seen[value] = i\n    return None\n\nassert two_sum([2, 7, 11], 9) == (0, 1)\nassert two_sum([3, 3], 6) == (0, 1)\nassert two_sum([3], 6) is None\nassert two_sum([-2, 5], 3) == (0, 1)\n"
+  "solution": "def two_sum(nums, target):\n    seen = {}  # value -> index among previously visited elements\n    for i, value in enumerate(nums):\n        complement = target - value\n        if complement in seen:\n            return (seen[complement], i)\n        seen[value] = i\n    return None\n\nassert two_sum([2, 7, 11], 9) == (0, 1)\nassert two_sum([3, 3], 6) == (0, 1)\nassert two_sum([3], 6) is None\nassert two_sum([-2, 5], 3) == (0, 1)\n",
+  "guide": {
+   "outcome": "Find two distinct indices using a dictionary of earlier values.",
+   "steps": [
+    "For each number, calculate target minus that number.",
+    "Check whether that value is already in seen before storing the current index.",
+    "Test duplicates, negatives, and no solution; then compute the majority-label baseline."
+   ],
+   "example": {
+    "input": "two_sum([3, 3], 6); majority prediction for 18 normal and 2 urgent cases",
+    "output": "(0, 1); 18/20 correct = 90% accuracy",
+    "note": "The local function returns None when no pair exists; high baseline accuracy can still miss every urgent case."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/two-sum/",
+    "label": "LeetCode: Two Sum",
+    "note": "Related exercise, not the on-page function. Attempt the problem, then compare its guaranteed-solution contract with the local no-solution case."
+   },
+   "learn": [
+    "For a number x, the missing partner is target - x. Keep earlier numbers in a dictionary so you can check for that partner.",
+    "Check first, then store the current number. This prevents using the same position twice."
+   ],
+   "check": "Use two distinct positions. Explain why checking before storing handles duplicates."
+  }
  },
  {
   "id": "day-03",
-  "title": "Two pointers with an invariant",
+  "title": "Find a pair in a sorted list",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "python",
@@ -281,12 +327,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Two pointers with an invariant trace, what do the state columns represent?",
+    "prompt": "In today's Find a pair in a sorted list trace, what do the state columns represent?",
     "check": "Track left, right, sum, decision. The last shown state is [2, 2, '—', 'stop: no pair']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Two pointers with an invariant to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Find a pair in a sorted list to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: For a sorted pair-sum problem, a sum that is too small permits discarding the current left candidate; prove why sortedness matters."
    },
    {
@@ -311,7 +357,7 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day02 (Hash maps and honest ML baselines); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day02 (Find a pair with a dictionary); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "array_pointers",
@@ -323,11 +369,34 @@
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
   },
-  "solution": "def has_pair(sorted_nums, target):\n    left, right = 0, len(sorted_nums) - 1\n    while left < right:\n        total = sorted_nums[left] + sorted_nums[right]\n        if total == target:\n            return True\n        if total < target:\n            left += 1\n        else:\n            right -= 1\n    return False\n\nassert has_pair([1, 3, 5, 8], 9)\nassert not has_pair([1, 3, 5, 8], 10)\nassert not has_pair([], 0)\nassert not has_pair([2], 4)\nassert has_pair([2, 2], 4)\n"
+  "solution": "def has_pair(sorted_nums, target):\n    left, right = 0, len(sorted_nums) - 1\n    while left < right:\n        total = sorted_nums[left] + sorted_nums[right]\n        if total == target:\n            return True\n        if total < target:\n            left += 1\n        else:\n            right -= 1\n    return False\n\nassert has_pair([1, 3, 5, 8], 9)\nassert not has_pair([1, 3, 5, 8], 10)\nassert not has_pair([], 0)\nassert not has_pair([2], 4)\nassert has_pair([2, 2], 4)\n",
+  "guide": {
+   "outcome": "Move two ends of a sorted list without skipping a possible pair.",
+   "steps": [
+    "Write down that the input must already be sorted.",
+    "Compare the two end values; move left for a small sum and right for a large sum.",
+    "Test empty, singleton, duplicate, and negative inputs; explain why unsorted input breaks the rule."
+   ],
+   "example": {
+    "input": "has_pair([1, 3, 5, 8], 9)",
+    "output": "True",
+    "note": "The pair is 1 and 8; the local function returns a Boolean, not indices."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+    "label": "LeetCode: Two Sum II — Input Array Is Sorted",
+    "note": "Related exercise, not the on-page function. Trace one sorted example with two pointers; note that LeetCode requests indices instead of a Boolean."
+   },
+   "learn": [
+    "Put one pointer at each end of the sorted list. Add the two values.",
+    "If the sum is too small, move the left pointer right. If too large, move the right pointer left. Sorting makes these moves safe."
+   ],
+   "check": "Explain why sorted input makes each pointer move safe."
+  }
  },
  {
   "id": "day-04",
-  "title": "Sliding windows: maintain valid state",
+  "title": "Find the longest stretch without repeats",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "python",
@@ -393,7 +462,7 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Sliding windows: maintain valid state trace, what do the state columns represent?",
+    "prompt": "In today's Find the longest stretch without repeats trace, what do the state columns represent?",
     "check": "Track right/ch, left after shrink, window, best. The last shown state is ['3/a', 2, 'ba', 2]. Explain units and assumptions, not only names."
    },
    {
@@ -423,8 +492,8 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day03 (Two pointers with an invariant); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day01 (Turn an idea into executable Python); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day03 (Find a pair in a sorted list); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day01 (Count events in Python); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "window_trace",
@@ -436,11 +505,34 @@
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
   },
-  "solution": "def longest_unique(text):\n    left = best = 0\n    active = set()\n    for right, ch in enumerate(text):\n        while ch in active:\n            active.remove(text[left])\n            left += 1\n        active.add(ch)\n        best = max(best, right - left + 1)\n    return best\n\nassert longest_unique('abba') == 2\nassert longest_unique('') == 0\nassert longest_unique('aaaa') == 1\nassert longest_unique('abcabcbb') == 3\n"
+  "solution": "def longest_unique(text):\n    left = best = 0\n    active = set()\n    for right, ch in enumerate(text):\n        while ch in active:\n            active.remove(text[left])\n            left += 1\n        active.add(ch)\n        best = max(best, right - left + 1)\n    return best\n\nassert longest_unique('abba') == 2\nassert longest_unique('') == 0\nassert longest_unique('aaaa') == 1\nassert longest_unique('abcabcbb') == 3\n",
+  "guide": {
+   "outcome": "Keep a moving stretch of text free of repeated characters.",
+   "steps": [
+    "Track the characters between left and right in a set.",
+    "While the next character is already present, remove characters from the left; then add it.",
+    "Update the best length and test abba, empty text, and repeated letters."
+   ],
+   "example": {
+    "input": "longest_unique('abba')",
+    "output": "2",
+    "note": "After the second b, shrink until the first b is gone; removing only a is not enough."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "label": "LeetCode: Longest Substring Without Repeating Characters",
+    "note": "Related exercise, not the on-page function. Attempt one example and explain why each character enters and leaves the window at most once."
+   },
+   "learn": [
+    "Keep a set of the characters in the current stretch of text. The left and right positions mark its ends.",
+    "Before adding a repeated character, remove characters from the left until the repeat is gone. Then record the length."
+   ],
+   "check": "Handle 'abba' correctly. Explain why one removal may not be enough."
+  }
  },
  {
   "id": "day-05",
-  "title": "Binary search and boundary contracts",
+  "title": "Find an insertion point",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "python_ml",
@@ -511,12 +603,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Binary search and boundary contracts trace, what do the state columns represent?",
+    "prompt": "In today's Find an insertion point trace, what do the state columns represent?",
     "check": "Track lo, hi, mid, value, next. The last shown state is [1, 1, '—', '—', 'return1']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Binary search and boundary contracts to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Find an insertion point to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: For lower-bound search on [lo,hi), values before lo are smaller than target; values at/after hi are candidate boundaries."
    },
    {
@@ -541,8 +633,8 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day04 (Sliding windows: maintain valid state); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day02 (Hash maps and honest ML baselines); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day04 (Find the longest stretch without repeats); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day02 (Find a pair with a dictionary); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "interval_and_split",
@@ -554,11 +646,34 @@
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
   },
-  "solution": "def lower_bound(nums, target):\n    lo, hi = 0, len(nums)\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if nums[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid\n    return lo\n\nassert lower_bound([1, 2, 2, 4], 2) == 1\nassert lower_bound([1, 2, 2, 4], 0) == 0\nassert lower_bound([1, 2, 2, 4], 5) == 4\nassert lower_bound([], 3) == 0\n"
+  "solution": "def lower_bound(nums, target):\n    lo, hi = 0, len(nums)\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if nums[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid\n    return lo\n\nassert lower_bound([1, 2, 2, 4], 2) == 1\nassert lower_bound([1, 2, 2, 4], 0) == 0\nassert lower_bound([1, 2, 2, 4], 5) == 4\nassert lower_bound([], 3) == 0\n",
+  "guide": {
+   "outcome": "Find the first position where a target could be inserted.",
+   "steps": [
+    "Use lo=0 and hi=len(nums); hi is outside the search range.",
+    "If nums[mid] is below target, set lo=mid+1; otherwise set hi=mid.",
+    "Test targets before, inside, and after the list, including duplicates; draw separate training, validation, and test sets."
+   ],
+   "example": {
+    "input": "lower_bound([1, 2, 2, 4], 2)",
+    "output": "1",
+    "note": "Return the first suitable position, not an arbitrary matching index."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/search-insert-position/",
+    "label": "LeetCode: Search Insert Position",
+    "note": "Related exercise, not the on-page function. Solve its insertion-position task, then add duplicate-value tests locally; the local contract includes duplicates."
+   },
+   "learn": [
+    "Binary search cuts the remaining search area in half. Here, find the first position whose value is at least the target.",
+    "Keep lo inside the search area and hi just outside it. When they meet, that position is the answer."
+   ],
+   "check": "Return the first suitable position, including duplicates and an empty list."
+  }
  },
  {
   "id": "day-06",
-  "title": "Optional consolidation: stack and queue",
+  "title": "Check bracket order",
   "minutes": 0,
   "optionalMinutes": 90,
   "focus": "review",
@@ -598,7 +713,7 @@
      "reject: top is ["
     ]
    ],
-   "caption": "Illustrative worked example: Optional consolidation: stack and queue. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Check bracket order. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -610,12 +725,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Optional consolidation: stack and queue trace, what do the state columns represent?",
+    "prompt": "In today's Check bracket order trace, what do the state columns represent?",
     "check": "Track input, stack, decision. The last shown state is [')', '([', 'reject: top is [']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Optional consolidation: stack and queue to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Check bracket order to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Use a list as a stack with append/pop; use collections.deque for efficient queue operations at both ends."
    },
    {
@@ -640,8 +755,8 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day05 (Binary search and boundary contracts); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day03 (Two pointers with an invariant); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day05 (Find an insertion point); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day03 (Find a pair in a sorted list); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "stack_trace",
@@ -652,11 +767,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Use a stack to check the nesting order of brackets.",
+   "steps": [
+    "If choosing this optional drill, decide how to handle non-bracket characters.",
+    "Push opening brackets; for a closing bracket, reject an empty stack or a mismatched top.",
+    "Return whether the stack is empty; test ([)], ], empty text, and nested pairs."
+   ],
+   "example": {
+    "input": "valid_brackets('([)]')",
+    "output": "False",
+    "note": "Equal opening and closing counts do not prove correct nesting."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/valid-parentheses/",
+    "label": "LeetCode: Valid Parentheses",
+    "note": "Related exercise, not the on-page function. Attempt its bracket-only examples, then write down your local non-bracket policy."
+   },
+   "learn": [
+    "A stack remembers the latest opening bracket. A closing bracket must match the bracket on top.",
+    "Matching counts are not enough. The order matters: ([)] has equal counts but the wrong nesting."
+   ],
+   "check": "Reject mismatched nesting, not only unequal bracket counts."
   }
  },
  {
   "id": "day-07",
-  "title": "Gate 1: can you implement without rescue?",
+  "title": "Check your Python basics",
   "minutes": 0,
   "optionalMinutes": 90,
   "focus": "gate",
@@ -692,7 +830,7 @@
      "gap to retest"
     ]
    ],
-   "caption": "Illustrative worked example: Gate 1: can you implement without rescue?. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Check your Python basics. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -704,12 +842,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Gate 1: can you implement without rescue? trace, what do the state columns represent?",
+    "prompt": "In today's Check your Python basics trace, what do the state columns represent?",
     "check": "Track evidence, classification. The last shown state is ['needed leading implementation hint', 'gap to retest']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Gate 1: can you implement without rescue? to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Check your Python basics to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Use a fresh arrays/hash-map problem or practical aggregation task. Record leading hints and autocomplete assistance."
    },
    {
@@ -734,8 +872,8 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day06 (Optional consolidation: stack and queue); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day04 (Sliding windows: maintain valid state); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day06 (Check bracket order); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day04 (Find the longest stretch without repeats); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "scorecard",
@@ -746,11 +884,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Record what you can implement without hints.",
+   "steps": [
+    "Open the related problem only when starting a fresh blank-file attempt; keep solutions closed.",
+    "Write a contract and tests, implement independently, and record any assistance.",
+    "Explain a simple ML baseline from memory; identify two concrete gaps rather than assigning yourself mastery."
+   ],
+   "example": {
+    "input": "Palindrome check for 'A man, a plan, a canal: Panama'",
+    "output": "True",
+    "note": "This is a suggested fresh assessment prompt, not a required local function signature."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/valid-palindrome/",
+    "label": "LeetCode: Valid Palindrome",
+    "note": "Related exercise, not the on-page function. Use the statement as a fresh assessment if unseen; if already practiced, choose another unseen problem with the same skill."
+   },
+   "learn": [
+    "Try a fresh problem before opening hints or examples. This shows which steps you can write without help.",
+    "A failed attempt is useful evidence. Name the exact difficulty: syntax, loop state, conditions, or tests."
+   ],
+   "check": "Name the exact step that needed help. Choose one small repair task."
   }
  },
  {
   "id": "day-08",
-  "title": "Trees: define the recursive result",
+  "title": "Find tree depth",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "python",
@@ -786,7 +947,7 @@
      2
     ]
    ],
-   "caption": "Illustrative worked example: Trees: define the recursive result. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Find tree depth. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -798,7 +959,7 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Trees: define the recursive result trace, what do the state columns represent?",
+    "prompt": "In today's Find tree depth trace, what do the state columns represent?",
     "check": "Track subtree, returned depth. The last shown state is ['root with one leaf', 2]. Explain units and assumptions, not only names."
    },
    {
@@ -828,9 +989,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day07 (Gate 1: can you implement without rescue?); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day05 (Binary search and boundary contracts); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day01 (Turn an idea into executable Python); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day07 (Check your Python basics); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day05 (Find an insertion point); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day01 (Count events in Python); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "tree_returns",
@@ -841,11 +1002,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Compute tree depth from the answers for its children.",
+   "steps": [
+    "Create a small node class with left and right children.",
+    "Return 0 for no node; otherwise return 1 plus the larger child depth.",
+    "Test an empty tree, a leaf, and a chain; explain how many nodes are visited."
+   ],
+   "example": {
+    "input": "max_depth on a root with one leaf child",
+    "output": "2",
+    "note": "Depth counts nodes on the longest root-to-leaf path; an empty tree has depth 0."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+    "label": "LeetCode: Maximum Depth of Binary Tree",
+    "note": "Related exercise, not the on-page function. Attempt the depth problem and compare its node fields with your minimal local node class."
+   },
+   "learn": [
+    "Define depth as the number of nodes on the longest path from the root to a leaf. An empty tree has depth zero.",
+    "Each node asks its children for their depths. Return one plus the larger answer."
+   ],
+   "check": "Handle an empty tree, a leaf, and a chain. Explain the base case."
   }
  },
  {
   "id": "day-09",
-  "title": "BFS: queue state and practical Python",
+  "title": "Read a tree one level at a time",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "python",
@@ -889,7 +1073,7 @@
      "empty"
     ]
    ],
-   "caption": "Illustrative worked example: BFS: queue state and practical Python. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Read a tree one level at a time. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -901,12 +1085,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's BFS: queue state and practical Python trace, what do the state columns represent?",
+    "prompt": "In today's Read a tree one level at a time trace, what do the state columns represent?",
     "check": "Track step, queue before, output, queue after. The last shown state is ['level3', 'D', '[D]', 'empty']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of BFS: queue state and practical Python to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Read a tree one level at a time to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Capture the current queue length before processing a tree level; newly enqueued children belong to the next level."
    },
    {
@@ -931,9 +1115,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day08 (Trees: define the recursive result); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day06 (Optional consolidation: stack and queue); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day02 (Hash maps and honest ML baselines); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day08 (Find tree depth); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day06 (Check bracket order); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day02 (Find a pair with a dictionary); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "queue_levels",
@@ -944,11 +1128,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Read a tree one level at a time using a queue.",
+   "steps": [
+    "Start a deque with the root, or return [] for no root.",
+    "Save the queue length before each level and remove exactly that many nodes, adding their children.",
+    "Append each level’s values and test empty, single-node, and multi-level trees."
+   ],
+   "example": {
+    "input": "levels on root A with children B and C",
+    "output": "[['A'], ['B', 'C']]",
+    "note": "Newly added children belong to the next level, not the current one."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+    "label": "LeetCode: Binary Tree Level Order Traversal",
+    "note": "Related exercise, not the on-page function. Trace the queue after each level, then attempt the traversal without copying a solution."
+   },
+   "learn": [
+    "A queue serves the oldest item first. Use it to visit a tree from the root outward.",
+    "Save the queue length before each level. Process that many nodes; their children belong to the next level."
+   ],
+   "check": "Keep each level separate. Explain why children wait for the next round."
   }
  },
  {
   "id": "day-10",
-  "title": "Fit a simple model without leakage",
+  "title": "Train a model without leaking test data",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "ml",
@@ -984,7 +1191,7 @@
      "evaluate frozen choices"
     ]
    ],
-   "caption": "Illustrative worked example: Fit a simple model without leakage. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Train a model without leaking test data. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -996,12 +1203,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Fit a simple model without leakage trace, what do the state columns represent?",
+    "prompt": "In today's Train a model without leaking test data trace, what do the state columns represent?",
     "check": "Track data, permitted operation. The last shown state is ['test', 'evaluate frozen choices']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Fit a simple model without leakage to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Train a model without leaking test data to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Split data before fitting preprocessing. Fit transforms on training data, then apply unchanged to validation/test."
    },
    {
@@ -1026,9 +1233,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day09 (BFS: queue state and practical Python); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day07 (Gate 1: can you implement without rescue?); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day03 (Two pointers with an invariant); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day09 (Read a tree one level at a time); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day07 (Check your Python basics); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day03 (Find a pair in a sorted list); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "data_pipeline",
@@ -1039,11 +1246,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Fit preprocessing and a simple model using training data only.",
+   "steps": [
+    "Load a small built-in classification dataset and split it before fitting anything.",
+    "Fit StandardScaler and LogisticRegression together in the starter pipeline on training data only.",
+    "Evaluate held-out predictions beside a majority-label baseline; state which rows each fit call saw."
+   ],
+   "example": {
+    "input": "Starter toy data: 8 rows, test_size=0.25, stratify=y",
+    "output": "6 training rows and 2 test rows",
+    "note": "These counts check the split mechanics; they are not a model-quality claim."
+   },
+   "link": {
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html#data-leakage",
+    "label": "scikit-learn: data leakage",
+    "note": "Open the data-leakage section and run or adapt its pipeline example; check that preprocessing never fits on held-out data."
+   },
+   "learn": [
+    "Keep some data separate so you can test the model on rows it did not learn from.",
+    "Split first. Fit both the data preparation and the model on training rows only. Let a pipeline keep these steps together."
+   ],
+   "check": "Show which rows each fit call sees. Compare with a simple baseline."
   }
  },
  {
   "id": "day-11",
-  "title": "Metrics: inspect errors before celebrating",
+  "title": "Measure precision and recall",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "ml",
@@ -1081,7 +1311,7 @@
      "≈0.667"
     ]
    ],
-   "caption": "Illustrative worked example: Metrics: inspect errors before celebrating. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Measure precision and recall. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -1093,12 +1323,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Metrics: inspect errors before celebrating trace, what do the state columns represent?",
+    "prompt": "In today's Measure precision and recall trace, what do the state columns represent?",
     "check": "Track metric, numerator, denominator, result. The last shown state is ['recall', 8, 12, '≈0.667']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Metrics: inspect errors before celebrating to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Measure precision and recall to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Different errors have different product costs. Threshold selection belongs on development/validation data, not final test data."
    },
    {
@@ -1123,9 +1353,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day10 (Fit a simple model without leakage); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day08 (Trees: define the recursive result); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day04 (Sliding windows: maintain valid state); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day10 (Train a model without leaking test data); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day08 (Find tree depth); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day04 (Find the longest stretch without repeats); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "confusion_matrix",
@@ -1136,11 +1366,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Calculate precision and recall and explain their different costs.",
+   "steps": [
+    "Write precision as TP/(TP+FP) and recall as TP/(TP+FN).",
+    "Implement both formulas and explicitly choose what a zero denominator means.",
+    "Test the given counts and zero-positive cases; explain the cost of missing an urgent case."
+   ],
+   "example": {
+    "input": "TP=8, FP=2, FN=4",
+    "output": "precision=0.8; recall=2/3",
+    "note": "The example avoids zero denominators; document your chosen policy before testing those cases."
+   },
+   "link": {
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html#precision-recall-f-measure-metrics",
+    "label": "scikit-learn: precision and recall",
+    "note": "Read the metric definitions, then compare your manual calculation with precision_score and recall_score on a tiny labelled example."
+   },
+   "learn": [
+    "Precision asks: of the cases called positive, how many were right? Recall asks: of all true positives, how many were found?",
+    "These measures answer different questions. Choose based on the cost of a false alarm versus a missed positive."
+   ],
+   "check": "Calculate both measures. State what happens when a denominator is zero."
   }
  },
  {
   "id": "day-12",
-  "title": "Heaps and top-k selection",
+  "title": "Find the largest k values",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "python",
@@ -1184,7 +1437,7 @@
      "5,7,8"
     ]
    ],
-   "caption": "Illustrative worked example: Heaps and top-k selection. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Find the largest k values. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -1196,12 +1449,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Heaps and top-k selection trace, what do the state columns represent?",
+    "prompt": "In today's Find the largest k values trace, what do the state columns represent?",
     "check": "Track incoming, retained top3. The last shown state is [1, '5,7,8']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Heaps and top-k selection to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Find the largest k values to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: State the invariant: after each input, the heap contains the largest min(k,seen_count) values."
    },
    {
@@ -1226,9 +1479,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day11 (Metrics: inspect errors before celebrating); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day09 (BFS: queue state and practical Python); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day05 (Binary search and boundary contracts); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day11 (Measure precision and recall); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day09 (Read a tree one level at a time); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day05 (Find an insertion point); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "heap_stream",
@@ -1239,11 +1492,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Keep only the largest k values in a small heap.",
+   "steps": [
+    "Choose and document behavior for k=0, k>n, and negative k.",
+    "Push values into a min-heap, removing its smallest value whenever its size exceeds k.",
+    "Return the retained values in descending order; test duplicates and negatives and compare with sorting."
+   ],
+   "example": {
+    "input": "top_k([3, 5, 8, 7], 3)",
+    "output": "[8, 7, 5]",
+    "note": "This asks for k values, not only the kth value; use a positive k within the list length for this example."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+    "label": "LeetCode: Kth Largest Element in an Array",
+    "note": "Related exercise, not the on-page function. Attempt its heap task; explain how returning one kth value differs from returning the complete top-k list."
+   },
+   "learn": [
+    "A min-heap keeps its smallest value at the top. Keep at most k values in it.",
+    "When a new value makes the heap too large, remove the smallest. The remaining values are the largest seen so far."
+   ],
+   "check": "Explain which values the heap keeps and when sorting would be simpler."
   }
  },
  {
   "id": "day-13",
-  "title": "Optional graph traversal and visited sets",
+  "title": "Visit graph nodes once",
   "minutes": 0,
   "optionalMinutes": 90,
   "focus": "review",
@@ -1283,7 +1559,7 @@
      "A,B,C"
     ]
    ],
-   "caption": "Illustrative worked example: Optional graph traversal and visited sets. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Visit graph nodes once. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -1295,12 +1571,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Optional graph traversal and visited sets trace, what do the state columns represent?",
+    "prompt": "In today's Visit graph nodes once trace, what do the state columns represent?",
     "check": "Track pop, new discovery, seen. The last shown state is ['C', 'none', 'A,B,C']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Optional graph traversal and visited sets to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Visit graph nodes once to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Graphs may contain cycles and repeated paths. Mark visited on enqueue/discovery to avoid redundant queue work."
    },
    {
@@ -1325,9 +1601,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day12 (Heaps and top-k selection); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day10 (Fit a simple model without leakage); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day06 (Optional consolidation: stack and queue); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day12 (Find the largest k values); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day10 (Train a model without leaking test data); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day06 (Check bracket order); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "graph_frontier",
@@ -1338,11 +1614,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Visit each reachable graph node once, even when paths form cycles.",
+   "steps": [
+    "If choosing this optional drill, draw a graph with a cycle and one disconnected node.",
+    "Start a queue and seen set with start; mark neighbors seen when adding them to the queue.",
+    "Return seen and test that disconnected nodes are absent and cycles stop."
+   ],
+   "example": {
+    "input": "reachable({'A':['B'], 'B':['A','C'], 'C':[], 'D':[]}, 'A')",
+    "output": "{'A', 'B', 'C'}",
+    "note": "Set display order does not matter."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+    "label": "LeetCode: Find if Path Exists in Graph",
+    "note": "Related exercise, not the on-page function. Use a visited set in its graph search; note that it returns a path-exists Boolean rather than every reachable node."
+   },
+   "learn": [
+    "A graph can have cycles and more than one path to the same node. Keep a set of nodes already discovered.",
+    "Mark a node when adding it to the queue, not later. This avoids adding it again from another path."
+   ],
+   "check": "Handle a cycle without visiting the same node repeatedly."
   }
  },
  {
   "id": "day-14",
-  "title": "Gate 2: transfer and simple ML reasoning",
+  "title": "Check Python and ML basics",
   "minutes": 0,
   "optionalMinutes": 90,
   "focus": "gate",
@@ -1374,7 +1673,7 @@
      "split+baseline+metric+failure analysis"
     ]
    ],
-   "caption": "Illustrative worked example: Gate 2: transfer and simple ML reasoning. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Check Python and ML basics. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -1386,12 +1685,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Gate 2: transfer and simple ML reasoning trace, what do the state columns represent?",
+    "prompt": "In today's Check Python and ML basics trace, what do the state columns represent?",
     "check": "Track question, needed evidence. The last shown state is ['valid ML result?', 'split+baseline+metric+failure analysis']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Gate 2: transfer and simple ML reasoning to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Check Python and ML basics to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Explain the tiny ML lab's baseline, split and largest errors in plain language."
    },
    {
@@ -1416,9 +1715,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day13 (Optional graph traversal and visited sets); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day11 (Metrics: inspect errors before celebrating); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day07 (Gate 1: can you implement without rescue?); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day13 (Visit graph nodes once); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day11 (Measure precision and recall); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day07 (Check your Python basics); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "evidence_gate",
@@ -1429,11 +1728,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Test whether a traversal skill transfers to a new problem.",
+   "steps": [
+    "Use an unseen related statement and start from a blank file without solution hints.",
+    "Write edge cases, implement, and record actual passes, failures, and help used.",
+    "Explain an ML data split and one way test information could leak into training; choose the next gap from evidence."
+   ],
+   "example": {
+    "input": "Flood fill a connected region already equal to the new color",
+    "output": "The image stays unchanged and the search terminates.",
+    "note": "This is an assessment edge case, not a new signature for the on-page starter."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/flood-fill/",
+    "label": "LeetCode: Flood Fill",
+    "note": "Related exercise, not the on-page function. Attempt it as a fresh transfer task if unseen; write the already-correct-color test before coding."
+   },
+   "learn": [
+    "Use a new coding task to test whether you can apply the idea in a different setting.",
+    "Then explain a model's baseline, data split, and mistakes. If one part is unclear, make it your next review task."
+   ],
+   "check": "Explain the model's baseline, split, measure, and largest mistakes without notes."
   }
  },
  {
   "id": "day-15",
-  "title": "Intervals: write the merge condition first",
+  "title": "Merge overlapping intervals",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "python",
@@ -1469,7 +1791,7 @@
      "[[1,6],[8,9]]"
     ]
    ],
-   "caption": "Illustrative worked example: Intervals: write the merge condition first. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Merge overlapping intervals. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -1481,12 +1803,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Intervals: write the merge condition first trace, what do the state columns represent?",
+    "prompt": "In today's Merge overlapping intervals trace, what do the state columns represent?",
     "check": "Track sorted interval, merged output. The last shown state is ['[8,9]', '[[1,6],[8,9]]']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Intervals: write the merge condition first to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Merge overlapping intervals to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Decide whether touching intervals merge. That product contract determines <= versus <."
    },
    {
@@ -1511,9 +1833,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day14 (Gate 2: transfer and simple ML reasoning); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day12 (Heaps and top-k selection); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day08 (Trees: define the recursive result); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day14 (Check Python and ML basics); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day12 (Find the largest k values); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day08 (Find tree depth); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "timeline_intervals",
@@ -1524,11 +1846,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Merge touching or overlapping intervals after sorting.",
+   "steps": [
+    "Define valid intervals and whether the input may be changed.",
+    "Sort by start; extend the last result when the next start is no greater than its end.",
+    "Test empty, nested, disjoint, and touching intervals; explain the sorting cost."
+   ],
+   "example": {
+    "input": "merge_intervals([[1, 4], [4, 6], [8, 9]])",
+    "output": "[[1, 6], [8, 9]]",
+    "note": "For this exercise touching endpoints merge, as in the starter comparison."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/merge-intervals/",
+    "label": "LeetCode: Merge Intervals",
+    "note": "Related exercise, not the on-page function. Attempt the problem, then compare input-mutation choices and touching-endpoint tests with your local function."
+   },
+   "learn": [
+    "Sort intervals by start position. Keep a list of merged intervals.",
+    "Compare each new interval with the last merged interval. Extend the last interval if they overlap; otherwise add a new one."
+   ],
+   "check": "State whether touching intervals merge. Test that choice."
   }
  },
  {
   "id": "day-16",
-  "title": "Tokens, embeddings and attention without mysticism",
+  "title": "How a language model predicts the next token",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "llm",
@@ -1568,7 +1913,7 @@
      "probabilities, not truth guarantees"
     ]
    ],
-   "caption": "Illustrative worked example: Tokens, embeddings and attention without mysticism. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: How a language model predicts the next token. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -1580,7 +1925,7 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Tokens, embeddings and attention without mysticism trace, what do the state columns represent?",
+    "prompt": "In today's How a language model predicts the next token trace, what do the state columns represent?",
     "check": "Track stage, example meaning. The last shown state is ['next-token distribution', 'probabilities, not truth guarantees']. Explain units and assumptions, not only names."
    },
    {
@@ -1610,9 +1955,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day15 (Intervals: write the merge condition first); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day13 (Optional graph traversal and visited sets); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day09 (BFS: queue state and practical Python); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day15 (Merge overlapping intervals); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day13 (Visit graph nodes once); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day09 (Read a tree one level at a time); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "llm_pipeline",
@@ -1623,11 +1968,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Explain how text becomes numbers without treating similarity as truth.",
+   "steps": [
+    "Draw text → tokens (text pieces) → vectors (number lists) → context-aware states → next-token prediction.",
+    "Use dot on two equal-length vectors and show each multiplication.",
+    "Explain why a large similarity score does not prove that a generated statement is supported by evidence."
+   ],
+   "example": {
+    "input": "dot([1, 2], [3, 4])",
+    "output": "11",
+    "note": "1×3 + 2×4 = 11; this is an arithmetic score, not a truth probability."
+   },
+   "link": {
+    "url": "https://huggingface.co/learn/llm-course/chapter1/4",
+    "label": "Official Hugging Face course: how Transformers work",
+    "note": "Read the model overview and self-attention explanation; redraw the text-to-prediction path in your own words."
+   },
+   "learn": [
+    "A tokenizer turns text into small units called tokens. The model represents these units as vectors of numbers.",
+    "Attention lets each position use earlier context. The model predicts a next-token distribution, adds a token, and repeats. Plausible text can still be false."
+   ],
+   "check": "Explain each stage from text to next token. Name one reason the answer may be false."
   }
  },
  {
   "id": "day-17",
-  "title": "Loss, gradients and overfitting",
+  "title": "Update a model with a gradient",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "ml",
@@ -1662,7 +2030,7 @@
      0.16
     ]
    ],
-   "caption": "Illustrative worked example: Loss, gradients and overfitting. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Update a model with a gradient. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -1674,12 +2042,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Loss, gradients and overfitting trace, what do the state columns represent?",
+    "prompt": "In today's Update a model with a gradient trace, what do the state columns represent?",
     "check": "Track quantity, before, after. The last shown state is ['squared loss', 4, 0.16]. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Loss, gradients and overfitting to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Update a model with a gradient to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: For squared loss(w*x-y)^2, the gradient is2*(w*x-y)*x; gradient descent moves opposite that gradient."
    },
    {
@@ -1704,9 +2072,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day16 (Tokens, embeddings and attention without mysticism); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day14 (Gate 2: transfer and simple ML reasoning); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day10 (Fit a simple model without leakage); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day16 (How a language model predicts the next token); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day14 (Check Python and ML basics); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day10 (Train a model without leaking test data); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "loss_and_curves",
@@ -1717,11 +2085,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Calculate one training update and explain what it changes.",
+   "steps": [
+    "Calculate prediction=w*x and squared loss=(prediction-y)**2.",
+    "Calculate gradient=2*(prediction-y)*x, then new_weight=w-lr*gradient.",
+    "Check the worked numbers and explain how stopping early can reduce fitting noise in training data."
+   ],
+   "example": {
+    "input": "w=1, x=2, y=0, lr=0.1",
+    "output": "prediction=2; loss=4; gradient=8; new weight≈0.2",
+    "note": "These are values to check, not a mandated return format for step; use a tolerance for floating-point comparisons."
+   },
+   "link": {
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html",
+    "label": "Official PyTorch: automatic differentiation",
+    "note": "Run the tutorial’s small gradient example locally with PyTorch installed; compare its automatic derivative with the scalar calculation here."
+   },
+   "learn": [
+    "A loss is a number that measures prediction error. A gradient tells you which direction increases that loss.",
+    "Training takes a small step in the opposite direction. Better training results do not guarantee better results on new data."
+   ],
+   "check": "Calculate the new weight. Explain why lower training loss may not help on new data."
   }
  },
  {
   "id": "day-18",
-  "title": "Prompting, retrieval or fine-tuning?",
+  "title": "Choose prompting, retrieval, or training",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "llm",
@@ -1761,7 +2152,7 @@
      "need for fine-tuning"
     ]
    ],
-   "caption": "Illustrative worked example: Prompting, retrieval or fine-tuning?. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Choose prompting, retrieval, or training. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -1773,12 +2164,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Prompting, retrieval or fine-tuning? trace, what do the state columns represent?",
+    "prompt": "In today's Choose prompting, retrieval, or training trace, what do the state columns represent?",
     "check": "Track failure, minimal experiment, not proven. The last shown state is ['wrong behavior pattern', 'inspect data/prompt before tuning', 'need for fine-tuning']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Prompting, retrieval or fine-tuning? to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Choose prompting, retrieval, or training to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Fine-tuning changes learned behavior and requires suitable data/evaluation; it is not a universal replacement for retrieval or reliable factual updating."
    },
    {
@@ -1803,9 +2194,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day17 (Loss, gradients and overfitting); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day15 (Intervals: write the merge condition first); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day11 (Metrics: inspect errors before celebrating); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day17 (Update a model with a gradient); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day15 (Merge overlapping intervals); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day11 (Measure precision and recall); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "decision_tree",
@@ -1816,11 +2207,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Choose a small experiment that matches the observed failure.",
+   "steps": [
+    "For each failure, write what went wrong before naming a technique.",
+    "Fill the starter decision table with a hypothesis, one change, and a measurable success check.",
+    "Cover missing policy text, invalid output format, and wrong reasoning; state what result would disprove each hypothesis."
+   ],
+   "example": {
+    "input": "Failure: answer omits a permitted policy that was not supplied.",
+    "output": "Experiment: supply the relevant policy and measure whether answers cite and correctly use it.",
+    "note": "Retrieval means fetching relevant material; it does not guarantee correct interpretation."
+   },
+   "link": {
+    "url": "https://platform.openai.com/docs/guides/model-optimization",
+    "label": "Official OpenAI: model optimization",
+    "note": "Read the evaluation and improvement workflow; write one test before deciding between changing instructions, supplying context, or training on examples."
+   },
+   "learn": [
+    "Start with the failure you can observe. Missing facts, unclear instructions, and an unsuitable learned behavior are different problems.",
+    "Try the smallest change that could fix the failure. Compare it with a baseline before adding more complexity."
+   ],
+   "check": "Choose one small experiment and say what result would disprove your guess."
   }
  },
  {
   "id": "day-19",
-  "title": "Practical coding: parse, validate, aggregate",
+  "title": "Read and count JSON records",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "python",
@@ -1864,7 +2278,7 @@
      "reject"
     ]
    ],
-   "caption": "Illustrative worked example: Practical coding: parse, validate, aggregate. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Read and count JSON records. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -1876,12 +2290,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Practical coding: parse, validate, aggregate trace, what do the state columns represent?",
+    "prompt": "In today's Read and count JSON records trace, what do the state columns represent?",
     "check": "Track row, parse, validate, action. The last shown state is ['{\"type\":3}', 'ok', 'fail', 'reject']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Practical coding: parse, validate, aggregate to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Read and count JSON records to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Separate parsing, validation and aggregation so malformed data has a deliberate policy."
    },
    {
@@ -1906,9 +2320,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day18 (Prompting, retrieval or fine-tuning?); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day16 (Tokens, embeddings and attention without mysticism); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day12 (Heaps and top-k selection); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day18 (Choose prompting, retrieval, or training); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day16 (How a language model predicts the next token); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day12 (Find the largest k values); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "validation_pipeline",
@@ -1919,11 +2333,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Parse one row at a time and count only validated records.",
+   "steps": [
+    "Choose fail-fast or continue-on-error behavior and a rejection-record format.",
+    "Parse each line as JSON; require an object with a string type field before counting it.",
+    "Test malformed JSON, missing fields, wrong types, valid rows, and Unicode; explain distinct-key memory growth."
+   ],
+   "example": {
+    "input": "Lines: {\"type\":\"bug\"}, {bad json}, {\"type\":\"bug\"}",
+    "output": "Counts contain bug: 2; the malformed row is recorded or rejected by the chosen policy.",
+    "note": "This describes behavior, not the exact rejection-record shape; keep the starter’s (counts, rejected) return."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/group-anagrams/",
+    "label": "LeetCode: Group Anagrams",
+    "note": "Related exercise, not the on-page function. Practice dictionary-based aggregation there, then return here to add JSON parsing and validation, which that problem does not cover."
+   },
+   "learn": [
+    "Separate three jobs: parse the text, check the fields, then count valid records.",
+    "Choose what to do with a bad row. Catch expected errors, record the rejection, and avoid hiding unrelated bugs."
+   ],
+   "check": "Test malformed JSON, missing fields, and wrong field types. Explain your rejection rule."
   }
  },
  {
   "id": "day-20",
-  "title": "Optional evaluation audit: units and baselines",
+  "title": "Compare measurements fairly",
   "minutes": 0,
   "optionalMinutes": 90,
   "focus": "evidence",
@@ -2003,9 +2440,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day19 (Practical coding: parse, validate, aggregate); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day17 (Loss, gradients and overfitting); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day13 (Optional graph traversal and visited sets); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day19 (Read and count JSON records); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day17 (Update a model with a gradient); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day13 (Visit graph nodes once); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "paired_metric_table",
@@ -2016,11 +2453,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Compare sizes using an explicit baseline and unit.",
+   "steps": [
+    "For each synthetic workload, write before and after with the same unit.",
+    "Calculate (after-before)/before and reject a non-positive baseline.",
+    "Report the sign and percentage; list why byte counts alone cannot establish cost, token usage, or correctness."
+   ],
+   "example": {
+    "input": "compare_sizes(120, 90); compare_sizes(80, 120)",
+    "output": "-0.25; 0.5",
+    "note": "A is a 25% reduction; B is a 50% increase. These are synthetic sizes, not project measurements."
+   },
+   "link": {
+    "url": "https://docs.python.org/3/tutorial/introduction.html#numbers",
+    "label": "Official Python tutorial: arithmetic with numbers",
+    "note": "Open the numbers examples, start Python, and evaluate (90-120)/120 and (120-80)/80; write the unit and baseline beside each result."
+   },
+   "learn": [
+    "State what you measured and which baseline you used. Bytes, tokens, cost, and correctness are different measures.",
+    "Use the same inputs for each version. Record worse results as well as better ones; small fixtures do not prove a broad improvement."
+   ],
+   "check": "Keep units and baselines explicit. Do not turn byte changes into unsupported cost claims."
   }
  },
  {
   "id": "day-21",
-  "title": "Gate 3: explain the code and its evidence",
+  "title": "Explain what tests prove",
   "minutes": 0,
   "optionalMinutes": 90,
   "focus": "gate",
@@ -2060,7 +2520,7 @@
      "unseen cases"
     ]
    ],
-   "caption": "Illustrative worked example: Gate 3: explain the code and its evidence. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Explain what tests prove. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -2072,12 +2532,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Gate 3: explain the code and its evidence trace, what do the state columns represent?",
+    "prompt": "In today's Explain what tests prove trace, what do the state columns represent?",
     "check": "The columns distinguish a claim, its directly supported scope, and evidence still missing."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Gate 3: explain the code and its evidence to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Explain what tests prove to a teammate, including one assumption.",
     "check": "Explain a small public or synthetic program through inputs, transformations, outputs, tests and failure cases."
    },
    {
@@ -2102,9 +2562,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day20 (Optional evaluation audit: units and baselines); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day18 (Prompting, retrieval or fine-tuning?); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day14 (Gate 2: transfer and simple ML reasoning); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day20 (Compare measurements fairly); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day18 (Choose prompting, retrieval, or training); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day14 (Check Python and ML basics); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "claim_evidence_limits",
@@ -2115,11 +2575,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Separate a narrow measurement from a broad success claim.",
+   "steps": [
+    "Attempt a fresh coding task without a solution, recording tests and any assistance.",
+    "Draw inputs → transformation → outputs → tests → possible failures for a small generic program.",
+    "Explain one ML or design choice; identify a measurement that could be misleading and a test that would expose it."
+   ],
+   "example": {
+    "input": "A lookup helper succeeds on 2 of 3 test cases.",
+    "output": "Report lookup success: 2/3; end-to-end task completion remains unmeasured.",
+    "note": "A component result does not establish whole-system correctness."
+   },
+   "link": {
+    "url": "https://docs.python.org/3/library/unittest.html#basic-example",
+    "label": "Python docs: basic unit-test example",
+    "note": "Read the basic example and write one test for a component claim and one separate test for the complete behavior."
+   },
+   "learn": [
+    "A passing test supports one defined behavior. It does not prove that every case works.",
+    "Explain a small program through its inputs, outputs, tests, and likely failure cases. Keep claims within the evidence."
+   ],
+   "check": "Name what a test proves and one thing it leaves untested."
   }
  },
  {
   "id": "day-22",
-  "title": "Retries, timeouts and idempotency",
+  "title": "Retry failed calls safely",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "systems",
@@ -2159,7 +2642,7 @@
      "raise; no infinite loop"
     ]
    ],
-   "caption": "Illustrative worked example: Retries, timeouts and idempotency. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Retry failed calls safely. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -2171,12 +2654,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Retries, timeouts and idempotency trace, what do the state columns represent?",
+    "prompt": "In today's Retry failed calls safely trace, what do the state columns represent?",
     "check": "Track attempt, response, next. The last shown state is ['last', 'retryable error', 'raise; no infinite loop']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Retries, timeouts and idempotency to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Retry failed calls safely to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Read-only is not equivalent to harmless: expensive queries and private-data reads still need bounds and authorization."
    },
    {
@@ -2201,9 +2684,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day21 (Gate 3: explain the code and its evidence); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day19 (Practical coding: parse, validate, aggregate); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day15 (Intervals: write the merge condition first); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day21 (Explain what tests prove); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day19 (Read and count JSON records); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day15 (Merge overlapping intervals); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "sequence_diagram",
@@ -2214,11 +2697,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Retry only eligible failures and stop after a fixed number of calls.",
+   "steps": [
+    "Define attempts as the maximum total calls and reject invalid values.",
+    "Call a fake fetch; on an exception, retry only if it is eligible and calls remain.",
+    "Test two failures then success, a non-retryable failure, and exhaustion; explain why repeating a write may be unsafe."
+   ],
+   "example": {
+    "input": "Fake fetch raises TimeoutError twice, then returns \"ok\"; attempts=3",
+    "output": "Returns \"ok\" after exactly 3 calls.",
+    "note": "Use a deterministic fake; no network or real waiting is needed. Retrying safely may require an operation that cannot duplicate effects."
+   },
+   "link": {
+    "url": "https://docs.python.org/3/library/unittest.mock.html#unittest.mock.Mock.side_effect",
+    "label": "Python docs: fake results with side_effect",
+    "note": "Use side_effect to fake two temporary errors followed by success. Test that your retry loop stops at its attempt limit."
+   },
+   "learn": [
+    "A retry can recover from a temporary failure. An endless retry can overload a service or repeat a side effect.",
+    "Set a limit and retry only suitable errors. A timeout does not prove the server did nothing."
+   ],
+   "check": "Stop after the attempt limit. Do not retry errors that cannot recover."
   }
  },
  {
   "id": "day-23",
-  "title": "Tools, prompt injection and code-owned boundaries",
+  "title": "Validate model tool calls",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "llm_systems",
@@ -2263,7 +2769,7 @@
      "not allowlisted"
     ]
    ],
-   "caption": "Illustrative worked example: Tools, prompt injection and code-owned boundaries. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Validate model tool calls. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -2275,12 +2781,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Tools, prompt injection and code-owned boundaries trace, what do the state columns represent?",
+    "prompt": "In today's Validate model tool calls trace, what do the state columns represent?",
     "check": "Track proposed argument, decision, reason. The last shown state is ['unknown tool', 'reject', 'not allowlisted']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Tools, prompt injection and code-owned boundaries to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Validate model tool calls to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: The model proposes a tool call; ordinary code checks identity, authorization, allowed tool, argument schema and resource limits before execution."
    },
    {
@@ -2305,9 +2811,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day22 (Retries, timeouts and idempotency); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day20 (Optional evaluation audit: units and baselines); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day16 (Tokens, embeddings and attention without mysticism); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day22 (Retry failed calls safely); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day20 (Compare measurements fairly); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day16 (How a language model predicts the next token); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "trust_boundary",
@@ -2318,11 +2824,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Reject tool calls that are outside a code-enforced allowlist.",
+   "steps": [
+    "Accept only get_issue and exactly one argument named issue_id.",
+    "Require type(issue_id) is int and membership in allowed_issue_ids; reject booleans and strings.",
+    "Test unknown names, extra fields, forbidden IDs, and hostile text without connecting a real tool."
+   ],
+   "example": {
+    "input": "allowed_call('get_issue', {'issue_id': True}, {1})",
+    "output": "False",
+    "note": "Python treats True as an int subclass; an exact-type check prevents this unintended match."
+   },
+   "link": {
+    "url": "https://platform.openai.com/docs/guides/agent-builder-safety",
+    "label": "Official OpenAI: safety in building agents",
+    "note": "Read the prompt-injection guidance; write two hostile input strings and show that your validator still rejects unauthorized calls."
+   },
+   "learn": [
+    "Treat a model's proposed tool call as untrusted input. Ordinary code must decide whether the call is allowed.",
+    "Check the tool name, argument names, types, and allowed resources. A prompt saying 'be safe' is not authorization."
+   ],
+   "check": "Reject unknown tools, extra arguments, wrong types, and unauthorized IDs."
   }
  },
  {
   "id": "day-24",
-  "title": "Evaluation design: avoid fooling yourself",
+  "title": "Design a small evaluation",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "ml_evidence",
@@ -2362,7 +2891,7 @@
      "production-safe"
     ]
    ],
-   "caption": "Illustrative worked example: Evaluation design: avoid fooling yourself. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Design a small evaluation. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -2374,12 +2903,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Evaluation design: avoid fooling yourself trace, what do the state columns represent?",
+    "prompt": "In today's Design a small evaluation trace, what do the state columns represent?",
     "check": "Track evaluation layer, example metric, cannot imply. The last shown state is ['unit tests', 'known cases pass', 'production-safe']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Evaluation design: avoid fooling yourself to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Design a small evaluation to a teammate, including one assumption.",
     "check": "Explain how case selection, held-out examples and independent replication affect what a small evaluation supports."
    },
    {
@@ -2404,9 +2933,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day23 (Tools, prompt injection and code-owned boundaries); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day21 (Gate 3: explain the code and its evidence); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day17 (Loss, gradients and overfitting); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day23 (Validate model tool calls); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day21 (Explain what tests prove); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day17 (Update a model with a gradient); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "eval_funnel",
@@ -2417,11 +2946,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Summarize raw results without hiding weak categories.",
+   "steps": [
+    "Count passed rows and total rows, then repeat those counts for each category.",
+    "Choose a return structure and test mixed categories and empty input without dividing by zero.",
+    "Write an evaluation card with question, sample, split, baseline, configuration, metric, failures, and limits."
+   ],
+   "example": {
+    "input": "Rows: pass in parsing, fail in parsing, pass in safety",
+    "output": "Overall 2/3; parsing 1/2; safety 1/1.",
+    "note": "These are raw successes and totals; define your own return structure consistently with the starter."
+   },
+   "link": {
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "label": "scikit-learn: model evaluation",
+    "note": "Open the evaluation guide and choose a metric for one specific failure cost; explain why an overall score could hide a weak category."
+   },
+   "learn": [
+    "Write the task and scoring rule before looking at results. Keep a simple baseline for comparison.",
+    "Count successes and failures, then group the mistakes. A small set can reveal problems without proving general reliability."
+   ],
+   "check": "Show raw counts and mistakes by category, not only one overall score."
   }
  },
  {
   "id": "day-25",
-  "title": "Light recall: Python invariants",
+  "title": "Review Python loop state",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "review",
@@ -2461,7 +3013,7 @@
      9
     ]
    ],
-   "caption": "Illustrative worked example: Light recall: Python invariants. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Review Python loop state. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -2473,7 +3025,7 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Light recall: Python invariants trace, what do the state columns represent?",
+    "prompt": "In today's Review Python loop state trace, what do the state columns represent?",
     "check": "Track processed prefix, total. The last shown state is ['[2,3,4]', 9]. Explain units and assumptions, not only names."
    },
    {
@@ -2503,9 +3055,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day24 (Evaluation design: avoid fooling yourself); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day22 (Retries, timeouts and idempotency); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day18 (Prompting, retrieval or fine-tuning?); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day24 (Design a small evaluation); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day22 (Retry failed calls safely); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day18 (Choose prompting, retrieval, or training); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "invariant_card",
@@ -2516,11 +3068,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Rebuild a familiar function and explain what stays true during its loop.",
+   "steps": [
+    "Choose one prior function and write its input, output, and edge cases from memory.",
+    "Rebuild it in a blank file before opening notes or the related exercise.",
+    "Run tests and state a loop invariant: a fact that remains true after each iteration."
+   ],
+   "example": {
+    "input": "Running total after processing 2, 3, 4",
+    "output": "9",
+    "note": "Invariant example: total equals the sum of values processed so far."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/two-sum/",
+    "label": "LeetCode: Two Sum",
+    "note": "Related exercise, not the on-page function. After recall, compare your contract and dictionary invariant with the problem statement; mark this as review, not a fresh assessment."
+   },
+   "learn": [
+    "Before writing a loop, say what each variable means. Check that this stays true after every iteration.",
+    "Rebuild one earlier function without looking. Use a small counterexample to find the first wrong state."
+   ],
+   "check": "Explain what each loop variable means before and after an iteration."
   }
  },
  {
   "id": "day-26",
-  "title": "Light recall: ML choices and limits",
+  "title": "Review ML choices",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "review",
@@ -2555,7 +3130,7 @@
      "support+abstention eval"
     ]
    ],
-   "caption": "Illustrative worked example: Light recall: ML choices and limits. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Review ML choices. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -2567,12 +3142,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Light recall: ML choices and limits trace, what do the state columns represent?",
+    "prompt": "In today's Review ML choices trace, what do the state columns represent?",
     "check": "Track task, candidate approach, test. The last shown state is ['answer from permitted docs', 'retrieval+model or simpler search', 'support+abstention eval']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Light recall: ML choices and limits to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Review ML choices to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Redraw the learning system: task/data→split→fit→validate→test→monitor."
    },
    {
@@ -2597,9 +3172,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day25 (Light recall: Python invariants); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day23 (Tools, prompt injection and code-owned boundaries); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day19 (Practical coding: parse, validate, aggregate); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day25 (Review Python loop state); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day23 (Validate model tool calls); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day19 (Read and count JSON records); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "concept_map",
@@ -2610,11 +3185,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Explain a previous ML lab and identify its evidence limits.",
+   "steps": [
+    "From memory, explain the task, simple baseline, split, metric, and likely failure.",
+    "Inspect the previous lab and check which rows each training step used.",
+    "Correct one gap and explain when an ordinary deterministic rule is enough."
+   ],
+   "example": {
+    "input": "permitted(10, 10); permitted(11, 10)",
+    "output": "True; False",
+    "note": "A fixed size limit can be enforced with ordinary code; it does not need a language model."
+   },
+   "link": {
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html#data-leakage",
+    "label": "scikit-learn: data leakage",
+    "note": "After your closed-book explanation, compare it with the data-leakage examples and inspect your own split for the same mistake."
+   },
+   "learn": [
+    "Explain why a model is needed before choosing one. Some tasks are better served by ordinary rules.",
+    "For a model-based task, name a baseline, a valid data split, a useful measure, and one likely failure."
+   ],
+   "check": "Explain the simplest useful baseline and why it fits the task."
   }
  },
  {
   "id": "day-27",
-  "title": "Optional full rehearsal: production plus AI design",
+  "title": "Practice coding and AI design",
   "minutes": 0,
   "optionalMinutes": 90,
   "focus": "gate",
@@ -2654,7 +3252,7 @@
      "authorization-test results"
     ]
    ],
-   "caption": "Illustrative worked example: Optional full rehearsal: production plus AI design. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Practice coding and AI design. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -2666,12 +3264,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Optional full rehearsal: production plus AI design trace, what do the state columns represent?",
+    "prompt": "In today's Practice coding and AI design trace, what do the state columns represent?",
     "check": "Track failure, response, measure. The last shown state is ['unauthorized tool', 'reject in code', 'authorization-test results']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Optional full rehearsal: production plus AI design to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Practice coding and AI design to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: A useful design distinguishes online serving, retrieval/data updates, evaluation and monitoring."
    },
    {
@@ -2696,9 +3294,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day26 (Light recall: ML choices and limits); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day24 (Evaluation design: avoid fooling yourself); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day20 (Optional evaluation audit: units and baselines); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day26 (Review ML choices); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day24 (Design a small evaluation); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day20 (Compare measurements fairly); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "architecture",
@@ -2709,11 +3307,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Design a read-only assistant with enforced limits and a safe fallback.",
+   "steps": [
+    "Draw input, allowed retrieval, answer, and validation for a generic read-only developer assistant.",
+    "Specify who enforces maximum calls, timeout, allowed data, and a no-write rule.",
+    "Rehearse a fresh coding task and ask a reviewer to challenge the design; mark it self-assessed if nobody reviews it."
+   ],
+   "example": {
+    "input": "Budget: at most 2 tool calls and a 5-second overall deadline",
+    "output": "Stop when either limit is reached; return a clear failure or safe partial answer without writes.",
+    "note": "A written budget is not enforcement; name the code boundary that checks it."
+   },
+   "link": {
+    "url": "https://platform.openai.com/docs/guides/agent-builder-safety",
+    "label": "Official OpenAI: safety in building agents",
+    "note": "Use the safety guidance as a checklist to review your diagram; add one adversarial case and one explicit stop condition."
+   },
+   "learn": [
+    "A small design needs clear inputs, outputs, limits, and failure handling. Explain a simple version before adding features.",
+    "Use fake tool calls and synthetic data. Show which checks ordinary code must enforce outside the model."
+   ],
+   "check": "Show where code enforces limits and permissions outside the model."
   }
  },
  {
   "id": "day-28",
-  "title": "Gate 4: use evidence, not confidence alone",
+  "title": "Check what you can do without help",
   "minutes": 0,
   "optionalMinutes": 90,
   "focus": "gate",
@@ -2753,7 +3374,7 @@
      "trade-off retest"
     ]
    ],
-   "caption": "Illustrative worked example: Gate 4: use evidence, not confidence alone. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Check what you can do without help. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -2765,12 +3386,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Gate 4: use evidence, not confidence alone trace, what do the state columns represent?",
+    "prompt": "In today's Check what you can do without help trace, what do the state columns represent?",
     "check": "Track dimension, evidence, next. The last shown state is ['design', 'reviewed mock', 'trade-off retest']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Gate 4: use evidence, not confidence alone to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Check what you can do without help to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: No aggregate score can hide a core inability to implement correct code independently."
    },
    {
@@ -2795,9 +3416,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day27 (Optional full rehearsal: production plus AI design); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day25 (Light recall: Python invariants); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day21 (Gate 3: explain the code and its evidence); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day27 (Practice coding and AI design); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day25 (Review Python loop state); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day21 (Explain what tests prove); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "readiness_table",
@@ -2808,11 +3429,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Base the next learning decision on observed independent work.",
+   "steps": [
+    "Inspect the last four fresh attempts, keeping hinted and independent work separate.",
+    "Check test evidence, explanations, and reviewer feedback; mark missing evidence unknown.",
+    "Choose one next priority and explain which observed failure supports it."
+   ],
+   "example": {
+    "input": "4 fresh tasks; 3 independent passes; no human review",
+    "output": "Provisional self-assessment: 3/4 independent passes; human review missing.",
+    "note": "Small samples and unreviewed work do not prove readiness."
+   },
+   "link": {
+    "url": "https://docs.python.org/3/library/unittest.html#basic-example",
+    "label": "Python docs: basic unit-test example",
+    "note": "Use the basic example to check that a claimed pass has a runnable test and observed result; add a missing edge-case test to one attempt."
+   },
+   "learn": [
+    "Confidence and evidence are not the same. Look at fresh attempts, tests, and explanations.",
+    "Record which parts still need hints. Choose one small task that could change your assessment."
+   ],
+   "check": "Separate work completed without help from work completed with hints."
   }
  },
  {
   "id": "day-29",
-  "title": "Repair the smallest recurring implementation gap",
+  "title": "Fix one repeated coding mistake",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "python",
@@ -2847,7 +3491,7 @@
      "one-node tree"
     ]
    ],
-   "caption": "Illustrative worked example: Repair the smallest recurring implementation gap. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Fix one repeated coding mistake. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -2859,12 +3503,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Repair the smallest recurring implementation gap trace, what do the state columns represent?",
+    "prompt": "In today's Fix one repeated coding mistake trace, what do the state columns represent?",
     "check": "Track expected, actual bug, smallest exposing input. The last shown state is ['leaf depth1', 'missing+1 gives0', 'one-node tree']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Repair the smallest recurring implementation gap to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Fix one repeated coding mistake to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Use one worked example only if needed; close it and implement independently."
    },
    {
@@ -2889,9 +3533,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day28 (Gate 4: use evidence, not confidence alone); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day26 (Light recall: ML choices and limits); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day22 (Retries, timeouts and idempotency); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day28 (Check what you can do without help); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day26 (Review ML choices); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day22 (Retry failed calls safely); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "counterexample_trace",
@@ -2902,11 +3546,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Fix one recurring error and test a small new variation.",
+   "steps": [
+    "Pick the smallest repeated failure and write its contract before coding.",
+    "Produce a counterexample that fails under the old logic, then repair the precise state update.",
+    "Write a fresh variation and test it independently; record the remaining gap."
+   ],
+   "example": {
+    "input": "Inclusive text window with left=0 and right=0 in 'a'",
+    "output": "Length is 1, from right-left+1.",
+    "note": "Use a single-character counterexample to expose a missing +1."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "label": "LeetCode: Longest Substring Without Repeating Characters",
+    "note": "Related exercise, not the on-page function. Use this only if window bounds are the selected gap; test empty and one-character inputs before a harder string. Otherwise repair your chosen prior pattern."
+   },
+   "learn": [
+    "Pick one mistake that appeared more than once. Make the smallest input that exposes it.",
+    "Fix the rule that caused the error. Then test a changed example to check that you learned more than one answer."
+   ],
+   "check": "Fix the repeated mistake, then pass a changed example without viewing the answer."
   }
  },
  {
   "id": "day-30",
-  "title": "Final independent coding and ML defense",
+  "title": "Write code and explain an ML model",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "gate",
@@ -2946,7 +3613,7 @@
      "complexity+variation"
     ]
    ],
-   "caption": "Illustrative worked example: Final independent coding and ML defense. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Write code and explain an ML model. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -2958,12 +3625,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Final independent coding and ML defense trace, what do the state columns represent?",
+    "prompt": "In today's Write code and explain an ML model trace, what do the state columns represent?",
     "check": "Track assessment stage, observable output. The last shown state is ['defend', 'complexity+variation']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Final independent coding and ML defense to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Write code and explain an ML model to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Afterward explain your tests, complexity and one requirement change before receiving feedback."
    },
    {
@@ -2988,9 +3655,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day29 (Repair the smallest recurring implementation gap); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day27 (Optional full rehearsal: production plus AI design); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day23 (Tools, prompt injection and code-owned boundaries); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day29 (Fix one repeated coding mistake); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day27 (Practice coding and AI design); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day23 (Validate model tool calls); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "evidence_packet",
@@ -3001,11 +3668,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Record a final independent attempt and a defensible ML explanation.",
+   "steps": [
+    "Choose an unseen coding statement, keep hints closed, and start from a blank file.",
+    "Run edge-case tests and explain time and extra-memory cost; log actual assistance.",
+    "Explain a baseline, data split, metric, and likely ML failure; choose one repair task from the observed result."
+   ],
+   "example": {
+    "input": "An unseen duplicate-detection task on [1, 2, 1]",
+    "output": "True",
+    "note": "This is a suggested assessment prompt, not proof of readiness or a required local signature."
+   },
+   "link": {
+    "url": "https://leetcode.com/problems/contains-duplicate/",
+    "label": "LeetCode: Contains Duplicate",
+    "note": "Related exercise, not the on-page function. Use the statement for an independent attempt if unseen and appropriately challenging; otherwise choose an unseen problem at your current level."
+   },
+   "learn": [
+    "Try one fresh coding task from a blank file. State the input rules, write tests, then implement.",
+    "Explain an ML baseline, split, measure, and likely failure. Record help honestly and choose one repair task."
+   ],
+   "check": "Keep the fresh code attempt and explain one remaining ML gap."
   }
  },
  {
   "id": "day-31",
-  "title": "Explain trade-offs like an experienced engineer",
+  "title": "Explain design trade-offs",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "systems_communication",
@@ -3040,7 +3730,7 @@
      "workload+maintenance"
     ]
    ],
-   "caption": "Illustrative worked example: Explain trade-offs like an experienced engineer. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Explain design trade-offs. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -3052,12 +3742,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Explain trade-offs like an experienced engineer trace, what do the state columns represent?",
+    "prompt": "In today's Explain design trade-offs trace, what do the state columns represent?",
     "check": "Track decision, alternative, constraint. The last shown state is ['simple data structure', 'specialized index', 'workload+maintenance']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Explain trade-offs like an experienced engineer to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Explain design trade-offs to a teammate, including one assumption.",
     "check": "Connect constraints, a concrete design, alternatives and observed failure modes using a public or synthetic example."
    },
    {
@@ -3082,9 +3772,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day30 (Final independent coding and ML defense); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day28 (Gate 4: use evidence, not confidence alone); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day24 (Evaluation design: avoid fooling yourself); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day30 (Write code and explain an ML model); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day28 (Check what you can do without help); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day24 (Design a small evaluation); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "decision_record",
@@ -3095,11 +3785,34 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Explain a decision with alternatives, evidence, and limits.",
+   "steps": [
+    "Choose a small public-safe example and state its requirement without personal or confidential details.",
+    "Explain your decision, one alternative, the measured result if any, and one limitation.",
+    "Give the explanation aloud and answer two follow-up questions; return to a weak coding or design gate if needed."
+   ],
+   "example": {
+    "input": "Requirement: classify a small labelled dataset with limited complexity.",
+    "output": "Choice: compare a simple model with a majority baseline; report held-out results only after measuring them.",
+    "note": "This is a generic decision example, not a claim about any person’s work."
+   },
+   "link": {
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "label": "scikit-learn: model evaluation",
+    "note": "Select one evaluation method and write why it fits your example; name one result it would not justify."
+   },
+   "learn": [
+    "A design choice depends on constraints. Explain a simple baseline and the cost of making it more complex.",
+    "Name the evidence that would make you choose differently. Use public or synthetic examples, not confidential project details."
+   ],
+   "check": "Name one alternative and the evidence that would change your choice."
   }
  },
  {
   "id": "day-32",
-  "title": "Harada review: decide the next honest step",
+  "title": "Review progress and choose the next step",
   "minutes": 60,
   "optionalMinutes": 0,
   "focus": "reflection",
@@ -3134,7 +3847,7 @@
      "targeted lesson"
     ]
    ],
-   "caption": "Illustrative worked example: Harada review: decide the next honest step. Read the code inputs and stated assumptions alongside the trace."
+   "caption": "Illustrative worked example: Review progress and choose the next step. Read the code inputs and stated assumptions alongside the trace."
   },
   "practice": [
    {
@@ -3146,12 +3859,12 @@
   "questions": [
    {
     "level": "Remember",
-    "prompt": "In today's Harada review: decide the next honest step trace, what do the state columns represent?",
+    "prompt": "In today's Review progress and choose the next step trace, what do the state columns represent?",
     "check": "Track baseline, latest evidence, next action. The last shown state is ['ML depth unknown', 'fill from teach-back', 'targeted lesson']. Explain units and assumptions, not only names."
    },
    {
     "level": "Understand",
-    "prompt": "Explain the central idea of Harada review: decide the next honest step to a teammate, including one assumption.",
+    "prompt": "Explain the central idea of Review progress and choose the next step to a teammate, including one assumption.",
     "check": "Use this mechanism in your own words: Success includes improved self-reliance: knowing what you can do, seeking feedback and adjusting the plan."
    },
    {
@@ -3176,9 +3889,9 @@
    }
   ],
   "review": [
-   "If selected as a high-value failure: re-solve day31 (Explain trade-offs like an experienced engineer); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day29 (Repair the smallest recurring implementation gap); no more than one/20min total, replacing new work.",
-   "If selected as a high-value failure: re-solve day25 (Light recall: Python invariants); no more than one/20min total, replacing new work."
+   "If selected as a high-value failure: re-solve day31 (Explain design trade-offs); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day29 (Fix one repeated coding mistake); no more than one/20min total, replacing new work.",
+   "If selected as a high-value failure: re-solve day25 (Review Python loop state); no more than one/20min total, replacing new work."
   ],
   "visual": {
    "kind": "before_after_evidence",
@@ -3189,6 +3902,29 @@
   "harada": {
    "before": "Read purpose; choose one important output and likely obstacle.",
    "after": "What improved independently? What failed/help was used? What would I change? Who helped? What next?"
+  },
+  "guide": {
+   "outcome": "Choose the next step from evidence instead of a mastery label.",
+   "steps": [
+    "Gather public-safe attempts, test results, help logs, and reviewer notes.",
+    "Mark each skill as unassessed, needs repair, or supported by specific evidence.",
+    "Choose one maintenance or repair task and a future retest point; keep learning progress separate from career predictions."
+   ],
+   "example": {
+    "input": "Coding evidence absent; ML evidence absent",
+    "output": "coding=unassessed; ml=unassessed; next action=collect a small independent sample.",
+    "note": "Missing evidence is unknown, not failure and not mastery."
+   },
+   "link": {
+    "url": "https://docs.python.org/3/library/unittest.html#basic-example",
+    "label": "Python docs: basic unit-test example",
+    "note": "Use the basic example to package one runnable evidence check for your next retest; keep private data out of anything shared."
+   },
+   "learn": [
+    "Compare an early attempt with a recent one. Look for a concrete skill you can now use without help.",
+    "Choose one thing to keep practicing and one small next task. Leave untested skills marked unknown."
+   ],
+   "check": "Keep untested skills marked unknown. Choose one concrete next exercise."
   }
  }
 ]</script>
@@ -3201,7 +3937,7 @@ const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=
 const blank=()=>({format:'fieldwork-daily',version:1,selectedDay:DAYS[0]?.id,days:{}});
 let state=blank(),locked=false,storageOK=true,recoveryRaw='',pendingRestore=null;
 function valid(x){if(!x||x.format!=='fieldwork-daily'||x.version!==1||!DAYS.some(d=>d.id===x.selectedDay)||!x.days||typeof x.days!=='object'||Array.isArray(x.days))throw Error('Not a daily-route backup.');let out=blank();out.selectedDay=x.selectedDay;for(const [id,s] of Object.entries(x.days)){if(!DAYS.some(d=>String(d.id)===id)||!s||typeof s!=='object')throw Error('Unknown learning day.');let clean={};for(const [k,v] of Object.entries(s)){if(!/^(done|task-\d+|answer-\d+|date|minutes|attempted|independent|help|stuck|next|notes)$/.test(k))throw Error('Unknown progress field.');if(k==='done'||k.startsWith('task-')){if(typeof v!=='boolean')throw Error('Invalid checkbox.')}else if(typeof v!=='string'||v.length>20000)throw Error('Invalid text field.');clean[k]=v}out.days[id]=clean}return out}
-function status(){ $('#storage-status').classList.toggle('warning',locked||!storageOK);$('#storage-message').textContent=locked?'Existing or changed data is protected from overwrite. Edits are in memory only. Back up before closing, then restore a valid backup.':storageOK?'Saved locally in this browser only. No automatic GitHub sync.':'Local storage is unavailable. Edits are in memory only; back up JSON before closing.';$('#recover').hidden=!recoveryRaw}
+function status(){ $('#storage-status').classList.toggle('warning',locked||!storageOK);$('#storage-message').textContent=locked?'Existing or changed data is protected from overwrite. Edits are in memory only. Back up before closing, then restore a valid backup.':storageOK?'Saved in this browser.':'Local storage is unavailable. Edits are in memory only; back up JSON before closing.';$('#recover').hidden=!recoveryRaw}
 try{const raw=localStorage.getItem(KEY);if(raw){try{state=valid(JSON.parse(raw))}catch{locked=true;recoveryRaw=raw}}}catch{storageOK=false}
 function save(){if(!locked)try{localStorage.setItem(KEY,JSON.stringify(state));storageOK=true}catch{storageOK=false}status()}
 function ds(){return state.days[state.selectedDay]??={}}
@@ -3209,21 +3945,38 @@ function toast(s){$('#toast').textContent=s;$('#toast').hidden=false;clearTimeou
 function download(name,text,type='application/json'){const url=URL.createObjectURL(new Blob([text],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 function localDate(){const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
 function prompt(){const d=DAYS.find(d=>d.id===state.selectedDay),s=ds();return `Please update my public Fieldwork learning log in https://github.com/albinshr/fieldwork (learning-log.md) with this actual daily report. Sanitize secrets, employer/customer data, and private details before committing. Record self-reported work, do not infer mastery or mark work I did not do. If unclear, ask me. Suggest my next learning step.\n\nDate: ${s.date||localDate()}\nLearning day: ${d.id} — ${d.title}\nTime spent (minutes): ${s.minutes||'Not recorded'}\nWhat I attempted / completed: ${s.attempted||'Not recorded'}\nWhat I implemented independently: ${s.independent||'Not recorded'}\nHints / AI help used: ${s.help||'Not recorded'}\nWhere I got stuck: ${s.stuck||'Not recorded'}\nNext step: ${s.next||'Not recorded'}\n\nOnly update the repo after reviewing this report. The website draft has not been synced.`}
-function duration(d){return d.minutes?d.minutes+' min'+(d.optionalMinutes?' + optional '+d.optionalMinutes+' min':''):'Optional flex · '+(d.optionalMinutes||90)+' min'}
 function focusLabel(d){return ({python:'Python implementation',python_ml:'Python & ML',ml:'ML refresh',llm:'LLM foundations',systems:'Engineering systems',llm_systems:'AI systems',review:'Optional review',gate:'Movable self-check',evidence:'Project evidence'})[d.focus]||'Python & AI'}
-function updateNav(){const completed=DAYS.filter(d=>state.days[d.id]?.done).length;$('#progress').max=DAYS.length;$('#progress').value=completed;$('#progress-count').textContent=`${completed} / ${DAYS.length} learning days marked complete`;$('#day-nav').innerHTML=DAYS.map(d=>`<button class="daylink ${state.days[d.id]?.done?'done':''}" data-day="${esc(d.id)}" ${d.id===state.selectedDay?'aria-current="step"':''}><small>${esc(d.date||'Day '+d.id)} · ${esc(duration(d))}</small>${esc(d.title)}</button>`).join('');$('#day-select').innerHTML=DAYS.map(d=>`<option value="${esc(d.id)}" ${d.id===state.selectedDay?'selected':''}>${esc(d.date||'Day '+d.id)}: ${esc(d.title)}</option>`).join('')}
+function dayLabel(d){return 'Day '+(DAYS.indexOf(d)+1)}
+function updateNav(){const completed=DAYS.filter(d=>state.days[d.id]?.done).length;$('#progress').max=DAYS.length;$('#progress').value=completed;$('#progress-count').textContent=`${completed} of ${DAYS.length} done`;$('#day-select').innerHTML=DAYS.map(d=>`<option value="${esc(d.id)}" ${d.id===state.selectedDay?'selected':''}>${esc(dayLabel(d))}: ${esc(d.title)}</option>`).join('')}
+function workedCode(d){return d.code.split('# YOUR IMPLEMENTATION DRILL')[0].replace('# Illustrative teaching fixture, not learner history.\n','').replace('# Worked mini-example (study after any closed-book assessment)\n','').trim()}
+function starterCode(d){return (d.code.split('# YOUR IMPLEMENTATION DRILL')[1]||d.code).trim()}
 function field(key,label,type='textarea'){const v=ds()[key]??(key==='date'?localDate():'');return `<div class="field"><label for="${key}">${esc(label)}</label>${type==='textarea'?`<textarea id="${key}" data-field="${key}" maxlength="20000">${esc(v)}</textarea>`:`<input id="${key}" data-field="${key}" type="${type}" value="${esc(v)}" ${type==='number'?'min="0" max="1440"':''}>`}</div>`}
 function openDay(id,focus=false){state.selectedDay=id;save();render();if(focus){$('#lesson-title').focus();$('#lesson-title').scrollIntoView({block:'start'})}}
-function render(){const d=DAYS.find(d=>d.id===state.selectedDay);if(!d)return;const s=ds();updateNav();$('#lesson-content').innerHTML=`<section class="lesson-head"><div class="meta">${esc(d.date||'Day '+d.id)} · ${esc(focusLabel(d))} · ${esc(duration(d))}</div><h2 id="lesson-title" tabindex="-1">${esc(d.title)}</h2><p class="small">${esc(d.scheduleNote||'')}</p><p class="next-action"><strong>Start here.</strong> ${esc(d.nextAction)}</p></section>
-<section class="block"><h3>Learn & trace</h3>${(d.sections||[]).map(s=>`<section><h4>${esc(s.title)}</h4><p class="section-copy">${esc(s.body)}</p></section>`).join('')}${d.code?`<h4>Worked example & your drill</h4><pre><code>${esc(d.code)}</code></pre>`:''}${d.trace?`<figure class="worked"><h4>Follow the state</h4><div class="table-scroll"><table><thead><tr>${d.trace.headers.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${d.trace.rows.map(row=>`<tr>${row.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><figcaption class="trace-caption">${esc(d.trace.caption||'Predict the next state before reading the next row.')}</figcaption></figure>`:''}${d.solution?`<details><summary>After your attempt: compare a complete implementation</summary><pre><code>${esc(d.solution)}</code></pre><p>Close this, explain each state change, then rebuild from a blank file. Record that you used the solution.</p></details>`:''}${d.resources?.length?`<details><summary>Optional reference</summary><ul>${d.resources.map(r=>`<li><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.label)}</a></li>`).join('')}</ul></details>`:''}</section>
-<section class="block"><h3>Implement before revealing</h3><p class="small">Use your own Python editor. Try from a blank file, run the edge cases, then check.</p>${(d.practice||[]).map((p,i)=>`<div class="practice-item"><label><input type="checkbox" data-field="task-${i}" ${s['task-'+i]?'checked':''}><span>${esc(p.prompt)}</span></label><details><summary>Hint</summary><p>${esc(p.hint)}</p></details><details><summary>Self-check</summary><p>${esc(p.check)}</p></details></div>`).join('')}</section>
-<section class="block"><h3>Think it through</h3><p class="small">Bloom prompts: recall, explain, apply, analyze, evaluate, and create. Answer first; use the self-check to find a gap, not to score yourself.</p>${(d.questions||[]).map((q,i)=>`<div class="question"><div class="level">${esc(q.level)}</div><label for="answer-${i}">${esc(q.prompt)}</label><textarea id="answer-${i}" data-field="answer-${i}" maxlength="20000">${esc(s['answer-'+i]||'')}</textarea><details><summary>Self-check</summary><p>${esc(q.check)}</p></details></div>`).join('')}</section>
-${d.review?.length?`<section class="block"><h3>Retrieve, don’t reread</h3><ul>${d.review.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></section>`:''}
-<section class="block">${field('notes','Scratch notes / one thing I can explain now')}<label class="complete"><input type="checkbox" data-field="done" ${s.done?'checked':''}><span>I finished this learning day. <small>Self-reported; it’s fine to come back.</small></span></label></section>
-<section class="block checkin"><h3>End of day: tell me what happened</h3><p>Two minutes is enough. Be honest about help used. Nothing here is published automatically.</p><p class="small">${esc(d.sharePrompt||'')}</p><div class="fields">${field('date','Report date','date')}${field('minutes','Actual minutes','number')}</div>${field('attempted','What did you attempt or complete?')}${field('independent','What could you implement without help?')}${field('help','What hints or AI help did you use?')}${field('stuck','Where are you still stuck?')}${field('next','Your next small step')}<p class="small"><strong>Public repo:</strong> remove confidential work, private code, credentials, and personal information before sharing. A local completion checkbox is not a published check-in.</p><label for="share-prompt"><strong>Your prompt to paste in Lor</strong></label><textarea id="share-prompt" readonly>${esc(prompt())}</textarea><div class="actions"><button id="copy-prompt" class="primary">Copy check-in prompt</button><button id="save-report">Download check-in text</button></div><p class="small" style="margin-top:12px">Paste it in this task’s Lor chat. The agent can then update the repo with your actual report. No GitHub update has happened yet.</p></section><div class="bottom-nav"><button id="prev" ${DAYS.indexOf(d)===0?'disabled':''}>Previous day</button><button id="next" class="primary" ${DAYS.indexOf(d)===DAYS.length-1?'disabled':''}>Next learning day</button></div>`}
-$('#day-nav').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(b)openDay(DAYS.find(d=>String(d.id)===b.dataset.day).id,true)});$('#day-select').addEventListener('change',e=>openDay(DAYS.find(d=>String(d.id)===e.target.value).id));$('#resume').onclick=()=>openDay((DAYS.find(d=>d.minutes>0&&!state.days[d.id]?.done)||DAYS[0]).id,true);
+function render(){
+ const d=DAYS.find(d=>d.id===state.selectedDay);if(!d)return;const s=ds(),g=d.guide||{};updateNav();
+ const learn=(g.learn||d.sections[0].body.split('\n\n').slice(0,2));
+ $('#lesson-content').innerHTML=`<section class="lesson-head"><h1 id="lesson-title" tabindex="-1">${esc(d.title)}</h1><p class="outcome">${esc(g.outcome||d.success)}</p></section>
+<section class="step" id="step-learn"><h2><span>Step 1</span>Learn</h2><div class="learn-copy">${learn.map(p=>`<p>${esc(p)}</p>`).join('')}</div><div class="code-head"><h3>Small worked example</h3><button class="copy-code" id="copy-worked">Copy example</button></div><pre id="worked-code"><code>${esc(workedCode(d))}</code></pre>
+${d.trace?`<details id="trace-details"><summary>Trace the state, one row at a time</summary><figure class="worked"><div class="table-scroll"><table><thead><tr>${d.trace.headers.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${d.trace.rows.map(row=>`<tr>${row.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><figcaption class="trace-caption">${esc(d.trace.caption||'Predict the next row before you read it.')}</figcaption></figure></details>`:''}
+<details id="explanation-details"><summary>More explanation</summary>${d.sections.map(section=>`<h4>${esc(section.title)}</h4><p class="section-copy">${esc(section.body)}</p>`).join('')}</details></section>
+<section class="step" id="step-practice"><h2><span>Step 2</span>Practice</h2><p>Use Python 3 in your editor. Copy the starter, fill the TODOs, then run your tests.</p><ol class="practice-steps">${(g.steps||[d.nextAction,'Write the code in your editor. Run an ordinary case and an edge case.','Compare the result with your prediction. Fix one mistake before asking for help.']).map(p=>`<li>${esc(p)}</li>`).join('')}</ol>
+${g.example?`<div class="example"><h3>One test to start with</h3><h4>Input</h4><pre>${esc(g.example.input)}</pre><h4>Expected output</h4><pre>${esc(g.example.output)}</pre><p>${esc(g.example.note||'Predict the result first. Then run your code.')}</p></div>`:''}
+<div class="code-head"><h3>Your starter</h3><button class="copy-code primary" id="copy-starter">Copy starter</button></div><pre id="starter-code"><code>${esc(starterCode(d))}</code></pre><p class="small">This is starter code, not a finished answer. Fill the TODOs, then run it in your editor.</p>
+${g.link?`<details class="practice-link"><summary>${g.link.url.includes('leetcode.com')?'Optional extra practice on LeetCode':'Reference for this task'}</summary><a id="practice-link" class="button" href="${esc(g.link.url)}" target="_blank" rel="noopener noreferrer">${esc(g.link.label)}</a><p>${esc(g.link.note)}</p><p class="small">Opens another site. Internet or an account may be needed. Mark completion here yourself.</p></details>`:''}
+${d.practice.map(p=>`<details class="practice-hint"><summary>Need a hint?</summary><p>${esc(p.hint)}</p></details><details class="practice-check"><summary>Check your approach</summary><p>${esc(p.check)}</p></details>`).join('')}
+${d.solution?`<details id="solution-details"><summary>After trying: compare a full solution</summary><pre><code>${esc(d.solution)}</code></pre><p>Close this. Explain each state change. Then write it again from a blank file. Record any help you used.</p></details>`:''}</section>
+<section class="step" id="step-check"><h2><span>Step 3</span>Check</h2><ul class="gate-list"><li>Run the example and one edge case.</li><li>Explain why the code gives those results.</li><li>${esc(g.check||d.success)}</li></ul>
+${d.practice.map((p,i)=>`<label class="task"><input type="checkbox" data-field="task-${i}" ${s['task-'+i]?'checked':''}><span>I tried the task and checked my result.</span></label>`).join('')}<label class="complete"><input type="checkbox" data-field="done" ${s.done?'checked':''}><span>Mark this day complete. <small>This is your own assessment.</small></span></label>
+<details id="bloom-details"><summary>Go deeper: six thinking questions</summary><p class="small">Bloom questions ask you to recall, explain, apply, analyze, evaluate, and create. Answer before opening each self-check.</p>${d.questions.map((q,i)=>`<div class="question"><div class="level">${esc(q.level)}</div><label for="answer-${i}">${esc(q.prompt)}</label><textarea id="answer-${i}" data-field="answer-${i}" maxlength="20000">${esc(s['answer-'+i]||'')}</textarea><details><summary>Self-check</summary><p>${esc(q.check)}</p></details></div>`).join('')}</details>
+${d.review?.length?`<details id="review-details"><summary>Review an earlier day</summary><p>Pick one earlier problem. Try it from memory before rereading.</p><ul>${d.review.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`:''}
+<details id="notes-details"><summary>Keep a note</summary>${field('notes','One thing I can explain / one thing to revisit')}</details>
+<details id="checkin-details"><summary>End-of-day check-in</summary><section class="checkin"><h3>What did you learn?</h3><p>Record what happened. Nothing here is published automatically.</p><div class="fields">${field('date','Report date','date')}${field('minutes','Actual minutes','number')}</div>${field('attempted','What did you try or finish?')}${field('independent','What could you do without help?')}${field('help','What hints or AI help did you use?')}${field('stuck','Where are you stuck?')}${field('next','What is your next small step?')}<p class="small"><strong>Public repo:</strong> remove confidential work, private code, credentials, and personal information before sharing.</p><label for="share-prompt"><strong>Your prompt to paste in Lor</strong></label><textarea id="share-prompt" readonly>${esc(prompt())}</textarea><div class="actions"><button id="copy-prompt" class="primary">Copy check-in prompt</button><button id="save-report">Download check-in text</button></div><p class="small" style="margin-top:12px">Paste in Lor. The agent can review your report and update the repo. No GitHub update has happened yet.</p></section></details></section>
+<div class="bottom-nav"><button id="prev" ${DAYS.indexOf(d)===0?'disabled':''}>Previous day</button><button id="next" class="primary" ${DAYS.indexOf(d)===DAYS.length-1?'disabled':''}>Next day</button></div>`
+}
+$('#day-select').addEventListener('change',e=>openDay(DAYS.find(d=>String(d.id)===e.target.value).id));$('#resume').onclick=()=>openDay((DAYS.find(d=>d.minutes>0&&!state.days[d.id]?.done)||DAYS[0]).id,true);
 $('#lesson').addEventListener('input',e=>{const k=e.target.dataset.field;if(!k)return;ds()[k]=e.target.type==='checkbox'?e.target.checked:e.target.value;save();if(k==='done')updateNav();$('#share-prompt').value=prompt()});
-$('#lesson').addEventListener('click',async e=>{if(e.target.id==='prev'||e.target.id==='next'){const i=DAYS.findIndex(d=>d.id===state.selectedDay)+(e.target.id==='next'?1:-1);if(DAYS[i])openDay(DAYS[i].id,true)}if(e.target.id==='copy-prompt'){try{await navigator.clipboard.writeText(prompt());toast('Copied. Paste in Lor; no repo update has happened.')}catch{$('#share-prompt').focus();$('#share-prompt').select();toast('Select and copy the prompt manually.')}}if(e.target.id==='save-report')download('fieldwork-check-in-'+(ds().date||localDate())+'.txt',prompt(),'text/plain')});
+async function copyText(text,message,selector){try{await navigator.clipboard.writeText(text);toast(message)}catch{const el=$(selector);el.focus();if(el.select)el.select();else{const range=document.createRange();range.selectNodeContents(el);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range)}toast('Select and copy the text manually.')}}
+$('#lesson').addEventListener('click',async e=>{const d=DAYS.find(d=>d.id===state.selectedDay);if(e.target.id==='prev'||e.target.id==='next'){const i=DAYS.indexOf(d)+(e.target.id==='next'?1:-1);if(DAYS[i])openDay(DAYS[i].id,true)}if(e.target.id==='copy-worked')await copyText(workedCode(d),'Example copied. Run it in your editor.','#worked-code');if(e.target.id==='copy-starter')await copyText(starterCode(d),'Starter copied. Fill the TODOs before running.','#starter-code');if(e.target.id==='copy-prompt')await copyText(prompt(),'Copied. Paste in Lor; no repo update has happened.','#share-prompt');if(e.target.id==='save-report')download('fieldwork-check-in-'+(ds().date||localDate())+'.txt',prompt(),'text/plain')});
 $('#backup').onclick=()=>download('fieldwork-daily-progress.json',JSON.stringify(state,null,2));$('#recover').onclick=()=>download('fieldwork-protected-storage.txt',recoveryRaw,'text/plain');$('#download').onclick=()=>download('fieldwork-daily.html',originalHTML,'text/html');
 $('#import').onclick=()=>$('#import-file').click();$('#import-file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{if(f.size>25000000)throw Error('File too large.');pendingRestore=valid(JSON.parse(await f.text()));$('#restore-summary').textContent=`${Object.keys(pendingRestore.days).length} learning-day records will replace your local daily progress.`;$('#restore-dialog').showModal()}catch(err){pendingRestore=null;toast('Restore rejected: '+err.message)}};$('#cancel-restore').onclick=()=>{pendingRestore=null;$('#restore-dialog').close()};$('#confirm-restore').onclick=()=>{if(!pendingRestore)return;state=pendingRestore;pendingRestore=null;locked=false;recoveryRaw='';save();render();$('#restore-dialog').close();toast('Daily-route progress restored locally.')};window.addEventListener('storage',e=>{if(e.key===KEY){locked=true;recoveryRaw=e.newValue||'';status()}});
 status();render();

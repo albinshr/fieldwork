@@ -38,6 +38,21 @@ test('daily curriculum has complete teaching scaffolds', () => {
   }
 });
 
+test('each day has clear steps, a test case, and a safe external practice link', () => {
+  const days = JSON.parse(html.match(/<script id="curriculum" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+  const hosts = new Set(['leetcode.com', 'docs.python.org', 'scikit-learn.org', 'docs.pytorch.org', 'huggingface.co', 'www.anthropic.com', 'platform.openai.com']);
+  for (const d of days) {
+    const g = d.guide;
+    assert.ok(g.outcome && g.learn.length >= 2 && g.steps.length === 3, d.id);
+    assert.ok(g.example.input && g.example.output && g.link.label && g.link.note, d.id);
+    const u = new URL(g.link.url);
+    assert.equal(u.protocol, 'https:');
+    assert.ok(hosts.has(u.hostname), u.hostname);
+    if (u.hostname === 'leetcode.com') assert.match(u.pathname, /^\/problems\/[a-z0-9-]+\/$/);
+    assert.ok(g.steps.every(step => !/^\d+\./.test(step)), 'The list supplies step numbers.');
+  }
+});
+
 test('original course remains standalone with its unchanged progress key', () => {
   const archive = readFileSync(new URL('../ai-lab.html', import.meta.url), 'utf8');
   assert.match(archive, /fieldwork-sde-ai-v1/);

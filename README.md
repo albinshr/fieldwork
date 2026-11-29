@@ -6,10 +6,14 @@ A simple learning website for Python interview implementation and an ML/AI refre
 
 ## Daily use
 
-1. Open the first unfinished learning day. Read the explanation and trace the worked example.
-2. Implement in your own Python editor before revealing hints or self-checks. Answer the Bloom prompts in your own words.
-3. Record actual time, independent work, help used, stuck points, and one next step.
-4. Copy the end-of-day prompt into the Fieldwork Lor chat. The agent can append your actual, sanitized report to [`learning-log.md`](learning-log.md). The website itself cannot push to GitHub or automatically sync.
+1. Choose a day. **Learn:** read two short explanations and a small worked example. Open the state trace if needed.
+2. **Practice:** follow three instructions, predict the example output, and copy the starter into your Python editor. Fill the TODOs and run your tests.
+3. **Check:** run an edge case and explain the result. Hints, full solutions where available, six Bloom questions, review, and notes stay collapsed until needed.
+4. Open **End-of-day check-in** and copy its prompt into the Fieldwork Lor chat. The agent can append your actual, sanitized report to [`learning-log.md`](learning-log.md). The website itself cannot push to GitHub or automatically sync.
+
+Every day has a targeted external practice or reference link. Related LeetCode exercises have their own input/output contracts; the page explains important differences. These links do not run the on-page starter or import external completion. External sites need internet and may require an account. Official reference pages were reachable during checking; LeetCode blocked automated inspection with HTTP 403, so current access and submission requirements were not verified. No free-access claims are made.
+
+There is no embedded Python interpreter or added runtime dependency. Lessons, copying, notes, and backups work offline. External exercises do not. Use **Tools & backup** for JSON backup/restore, the offline download, and the original AI lab.
 
 This is a public repository: never share credentials, confidential employer code/data, customer information, or private interview material. No reports have been fabricated. Completion is self-reported, not grading or a hiring guarantee.
 
