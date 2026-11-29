@@ -1,5 +1,9 @@
 # Personal progress/recovery downloads must stay private.
 fieldwork-sde-progress*.json
 fieldwork-rejected-storage*.txt
+fieldwork-daily-progress*.json
+fieldwork-protected-storage*.txt
+fieldwork-check-in-*.txt
+fieldwork-daily.html
 .DS_Store
 Thumbs.db

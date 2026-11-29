@@ -6,7 +6,7 @@ import {join} from 'node:path';
 import {fileURLToPath, pathToFileURL} from 'node:url';
 
 if (typeof WebSocket !== 'function') throw Error('Use Node.js 22 or newer.');
-const APP=fileURLToPath(new URL('../index.html',import.meta.url));
+const APP=fileURLToPath(new URL('../ai-lab.html',import.meta.url));
 const TEMP=fs.mkdtempSync(join(tmpdir(),'fieldwork-test-'));
 const OUT=join(TEMP,'results');fs.mkdirSync(OUT);
 console.log('Test output: '+OUT);
