@@ -22,7 +22,7 @@ jobs:
       - name: Check out source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Check static app
-        run: node --test tests/static.test.mjs
+        run: node --test tests/static.test.mjs tests/two-hour.test.mjs
       - name: Configure Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - name: Prepare public files only

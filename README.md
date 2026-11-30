@@ -6,11 +6,32 @@ A simple learning website for Python interview implementation and an ML/AI refre
 
 ## Daily use
 
-1. Choose a day. **Learn:** read two short explanations and a small worked example. Open the state trace if needed.
+1. Choose a day. **Learn:** attempt the recall prompt, define unfamiliar words, predict a worked result, then inspect the state trace. Each day now has a substantive two-hour learning sequence, not only a longer time label.
 2. **Practice:** edit the starter directly on the page. Changes save independently for each day. **Copy code** copies the current draft. **Reset starter** asks before replacing edited code and does not touch notes or answers.
 3. Click **Run code** to execute the current Python draft locally. Use `print(...)` to see values. The first five drills also offer **Run lesson tests**, with the actual test code visible. A finished run is not a test pass.
 4. **Check:** run an edge case and explain the result. Hints, full solutions where available, six Bloom questions, review, and notes stay collapsed until needed.
 5. Open **End-of-day check-in** and copy its prompt into the Fieldwork Lor chat. The agent can append your actual, sanitized report to [`learning-log.md`](learning-log.md). The website itself cannot push to GitHub or automatically sync.
+
+## Two-hour Pomodoro flow
+
+Each of the 32 lessons uses **four 25-minute focus blocks, three 5-minute short breaks, and a 5-minute wrap-up: 120 minutes total**. This is 100 minutes of focused learning, not 120 minutes plus breaks.
+
+| Order | Minutes | Work or rest |
+| --- | ---: | --- |
+| Focus 1 | 25 | Recall for 5; learn, predict, and trace for 20 |
+| Short break 1 | 5 | Step away, stretch, or get water; return to guided step 1 |
+| Focus 2 | 25 | Guided steps 1–3, with concrete microsteps and expected checks |
+| Short break 2 | 5 | Rest; this ends the first 60 minutes. Save a resume note if splitting |
+| Focus 3 | 25 | Guided steps 4–5 for 15; original-task tests and debugging for 10 |
+| Short break 3 | 5 | Rest; return to the independent variation |
+| Focus 4 | 25 | One scoped variation for 15; explain two thinking questions for 10 |
+| Wrap-up | 5 | Record actual work, help used, unfinished cases, and next step; export if useful |
+
+After wrapping up, take a longer restorative break of about 15–30 minutes **outside** this two-hour plan. A short break is not another exercise. Use your own timer if useful; the site does not auto-start a timer, request notifications, or mark completion from elapsed time. Adapt the pattern when needed; it is not a proven optimal duration for everyone. [Introduction by the technique’s creator](https://www.atlassian.com/blog/innovation/the-pomodoro-technique-for-better-productivity).
+
+Every lesson includes defined vocabulary, a runnable standard-library demonstration, a state trace, five guided phases with small actions and checks, graduated hints, an independently named variation, expected cases, debugging cues, and six task-specific Bloom questions. The 60-minute pause names the next step; code, notes, and answers remain saved. Existing completion marks stay self-reported, and actual minutes are never replaced with the suggested 120.
+
+Scientific model fitting remains explicitly external when it needs scikit-learn. Browser examples use arithmetic and small split audits instead of pretending unsupported packages run. Assessment demonstrations stay closed until after the attempt. Copy example copies text only; it never replaces the task draft. Existing lesson tests cover the original drill, not every variation or design artifact.
 
 Every day has a targeted external practice or reference link. Related LeetCode exercises have their own input/output contracts; the page explains important differences. These links do not run the on-page starter or import external completion. External sites need internet and may require an account. Official reference pages were reachable during checking; LeetCode blocked automated inspection with HTTP 403, so current access and submission requirements were not verified. No free-access claims are made.
 
@@ -51,8 +72,9 @@ No install or build step is needed. Open `index.html` directly or run `python3 -
 With Node.js 22+ and an installed Chrome/Chromium (optionally set `CHROME_BIN`):
 
 ```sh
-node --test tests/static.test.mjs
+node --test tests/static.test.mjs tests/two-hour.test.mjs
 npm test
+npm run test:lesson-demos
 ```
 
 Tests use temporary isolated browser profiles and synthetic progress outside the repository. No npm install or browser download is required. The runner suite needs internet to download pinned Pyodide files. Checks cover both tracks, project-subpath serving, desktop/mobile layout, draft isolation and persistence, reset confirmation, current-code copying, actual Python output/errors/assertions, Stop/timeouts, fresh interpreters, loading failure/retry, offline handling, stale run records, Markdown/JSON exports and restores, literal HTML/backtick safety, and storage-failure protection.

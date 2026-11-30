@@ -8,6 +8,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node tests/daily-browser.mjs && node tests/browser.mjs && node tests/editor-runner.mjs"
+    "test": "node --test tests/two-hour.test.mjs && node tests/daily-browser.mjs && node tests/browser.mjs && node tests/editor-runner.mjs",
+    "test:lesson-demos": "node tests/lesson-demos.mjs"
   }
 }

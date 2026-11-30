@@ -32,7 +32,7 @@ test('daily curriculum has complete teaching scaffolds', () => {
   for (const d of days) {
     assert.ok(d.title && d.nextAction && d.code && d.sections.length && d.practice.length && d.trace.rows.length, d.title);
     assert.equal(d.date, undefined, 'Public lessons use sequence numbers, not a personal calendar.');
-    assert.ok(['Optional movable practice. Skip or revisit as useful.', 'A suggested one-hour learning block; split or move it as needed.'].includes(d.scheduleNote));
+    assert.equal(d.scheduleNote, 'Suggested Pomodoro plan: 4×25-minute focus blocks + 3×5-minute short breaks + 5-minute wrap-up = 120 minutes.');
     assert.deepEqual(d.questions.map(q => q.level), ['Remember','Understand','Apply','Analyze','Evaluate','Create']);
     assert.ok(d.questions.every(q => q.prompt && q.check));
   }
