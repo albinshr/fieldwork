@@ -5,7 +5,7 @@ import { Script } from 'node:vm';
 
 const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 
-test('standalone app has its title and no external runtime assets', () => {
+test('lessons have a title and no eagerly loaded external runtime assets', () => {
   assert.match(html, /<title>Fieldwork — Python & AI practice<\/title>/);
   assert.doesNotMatch(html, /<script\b[^>]*\bsrc\s*=/i);
   assert.doesNotMatch(html, /<link\b[^>]*\brel\s*=\s*["']stylesheet["']/i);
