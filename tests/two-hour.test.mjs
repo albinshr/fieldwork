@@ -6,8 +6,8 @@ const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const days=JSON.parse(html.match(/<script id="curriculum" type="application\/json">([\s\S]*?)<\/script>/)[1]);
 const levels=['Remember','Understand','Apply','Analyze','Evaluate','Create'];
 
-test('all 32 lessons use four Pomodoro focus blocks, real breaks, and a 60-minute pause',()=>{
- assert.equal(days.length,32);
+test('all 38 lessons use four Pomodoro focus blocks, real breaks, and a 60-minute pause',()=>{
+ assert.equal(days.length,38);
  for(const d of days){
   const t=d.session;
   assert.equal(d.minutes,120,d.id);

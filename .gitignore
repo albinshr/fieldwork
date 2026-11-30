@@ -2,6 +2,7 @@
 fieldwork-sde-progress*.json
 fieldwork-rejected-storage*.txt
 fieldwork-daily-progress*.json
+fieldwork-progress-*.md
 fieldwork-protected-storage*.txt
 fieldwork-check-in-*.txt
 fieldwork-daily.html

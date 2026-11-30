@@ -27,7 +27,9 @@ test('every executable inline script parses', () => {
 test('daily curriculum has complete teaching scaffolds', () => {
   const source = html.match(/<script id="curriculum" type="application\/json">([\s\S]*?)<\/script>/)[1];
   const days = JSON.parse(source);
-  assert.equal(days.length, 32);
+  assert.equal(days.length, 38);
+  assert.equal(days.filter(d => !d.track).length, 32);
+  assert.equal(days.filter(d => d.track === 'post-training').length, 6);
   assert.equal(new Set(days.map(d => d.id)).size, days.length);
   for (const d of days) {
     assert.ok(d.title && d.nextAction && d.code && d.sections.length && d.practice.length && d.trace.rows.length, d.title);
